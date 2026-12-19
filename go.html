@@ -1,0 +1,10 @@
+<script>
+const url = "https://sanathan.sharmahimanshu.com.np/";
+
+if (/Android/i.test(navigator.userAgent)) {
+  location.href = "intent://sanathan.sharmahimanshu.com.np/#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" +
+    encodeURIComponent(url) + ";end";
+} else {
+  location.replace(url);
+}
+</script>
