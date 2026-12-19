@@ -1,0 +1,1899 @@
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mithila Chronicle — संस्कृति, कथा र समुदाय</title>
+<meta name="description" content="Mithila Chronicle is a Nepali, Maithili and English digital magazine and community portal for Mithila heritage, Sanatan Dharma history, festivals, quizzes, stories, words and cultural quotes.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#7a1f2b">
+<link rel="canonical" href="https://mithilachronicle.vercel.app/">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mithila Chronicle">
+<meta property="og:description" content="संस्कृति कथा, सनातन इतिहास, क्विज, शब्द र समुदाय — Mithila Chronicle मा स्वागत छ।">
+<meta property="og:url" content="https://mithilachronicle.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Mithila Chronicle",
+  "url": "https://mithilachronicle.vercel.app/",
+  "description": "Digital magazine and community portal for Mithila, Maithili, Sanatan Dharma and Nepali cultural heritage.",
+  "areaServed": ["Nepal", "India", "Diaspora"],
+  "sameAs": []
+}
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700&display=swap');
+:root{
+  --saffron:#f4a261;
+  --saffron-2:#ffd8a8;
+  --maroon:#7a1f2b;
+  --maroon-2:#a52a3a;
+  --cream:#fff8ed;
+  --cream-2:#fff1dc;
+  --ink:#2b1a17;
+  --muted:#6b5650;
+  --green:#2f6b5f;
+  --gold:#c9963f;
+  --white:#ffffff;
+  --border:rgba(122,31,43,.22);
+  --shadow:0 18px 45px rgba(74,35,25,.13);
+  --shadow-soft:0 10px 25px rgba(74,35,25,.09);
+  --radius:22px;
+  --font:'Noto Sans Devanagari', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --serif:'Noto Serif Devanagari', 'Noto Sans Devanagari', serif;
+}
+body.dark{
+  --cream:#171013;
+  --cream-2:#21151a;
+  --white:#1b1216;
+  --ink:#fff4ea;
+  --muted:#c9b3ab;
+  --border:rgba(244,162,97,.28);
+  --shadow:0 18px 45px rgba(0,0,0,.35);
+  --shadow-soft:0 10px 25px rgba(0,0,0,.25);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 10% 0%, rgba(244,162,97,.22), transparent 32%),
+    radial-gradient(circle at 100% 10%, rgba(165,42,58,.14), transparent 30%),
+    linear-gradient(180deg, var(--cream), var(--cream-2));
+  min-height:100vh;
+  line-height:1.65;
+}
+body.dark{background:
+  radial-gradient(circle at 10% 0%, rgba(244,162,97,.12), transparent 32%),
+  radial-gradient(circle at 100% 10%, rgba(165,42,58,.18), transparent 30%),
+  linear-gradient(180deg, #171013, #100b0d);}
+img{max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+.container{width:min(1140px, calc(100% - 32px));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--maroon);color:white;padding:10px 14px;z-index:999}
+.skip:focus{left:10px;top:10px}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(14px);
+  background:color-mix(in srgb, var(--cream) 88%, transparent);
+  border-bottom:2px solid var(--border);
+}
+body.dark .site-header{background:rgba(23,16,19,.9)}
+.header-inner{display:flex;align-items:center;gap:14px;min-height:74px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.2px;white-space:nowrap}
+.brand-mark{
+  width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+  color:white;background:linear-gradient(135deg,var(--maroon-2),var(--maroon));
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35), 0 8px 18px rgba(122,31,43,.25);
+  font-family:var(--serif);font-size:24px
+}
+.main-nav{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+.main-nav::-webkit-scrollbar{display:none}
+.main-nav button{
+  border:0;background:transparent;color:var(--ink);padding:9px 12px;border-radius:999px;font-weight:700;white-space:nowrap;opacity:.82;transition:.18s ease
+}
+.main-nav button:hover{background:rgba(244,162,97,.24);opacity:1}
+.main-nav button.active{background:linear-gradient(135deg,var(--maroon-2),var(--maroon));color:white;opacity:1}
+.controls{display:flex;align-items:center;gap:8px;flex-shrink:0}
+select,button.ghost,textarea{
+  border:1.5px solid var(--border);background:var(--white);color:var(--ink);border-radius:14px;padding:10px 12px
+}
+button.ghost{box-shadow:var(--shadow-soft);transition:transform .15s ease, border-color .15s ease}
+button.ghost:hover{border-color:var(--maroon);transform:translateY(-1px)}
+button.primary{
+  border:0;color:white;background:linear-gradient(135deg,var(--maroon-2),var(--maroon));
+  padding:11px 16px;border-radius:999px;font-weight:800;box-shadow:0 12px 24px rgba(122,31,43,.22);transition:transform .15s ease
+}
+button.primary:hover{transform:translateY(-1px)}
+button.gold{
+  border:0;color:#2b1a17;background:linear-gradient(135deg,var(--saffron-2),var(--saffron));
+  padding:11px 16px;border-radius:999px;font-weight:900;box-shadow:0 12px 24px rgba(201,150,63,.25);transition:transform .15s ease
+}
+button.gold:hover{transform:translateY(-1px)}
+button.small{padding:7px 11px;border-radius:12px;font-weight:800}
+.page{display:none;animation:fade .25s ease}
+.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.35);opacity:.6}}
+.live-badge{
+  display:inline-flex;align-items:center;gap:7px;padding:5px 12px;border-radius:999px;
+  background:rgba(47,107,95,.16);border:1px solid var(--green);color:var(--green);
+  font-size:.78rem;font-weight:800;letter-spacing:.03em;
+}
+body.dark .live-badge{background:rgba(47,107,95,.28);color:#9de2d4;border-color:#5bb8a6}
+.live-dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulseDot 1.6s infinite}
+body.dark .live-dot{background:#7be3ce}
+.live-badge.paused{background:rgba(165,42,58,.14);border-color:var(--maroon-2);color:var(--maroon-2)}
+.live-badge.paused .live-dot{background:var(--maroon-2);animation:none}
+
+.hero{padding:34px 0 18px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:center}
+.hero-card{
+  position:relative;overflow:hidden;border:3px solid var(--maroon);border-radius:32px;
+  padding:30px;background:
+    linear-gradient(135deg, rgba(244,162,97,.38), transparent 40%),
+    linear-gradient(135deg, rgba(165,42,58,.16), transparent 55%),
+    var(--white);
+  box-shadow:var(--shadow);
+}
+.hero-card:before,.hero-card:after{
+  content:"";position:absolute;width:180px;height:180px;border-radius:50%;border:3px dashed rgba(122,31,43,.22);pointer-events:none
+}
+.hero-card:before{right:-40px;top:-50px}
+.hero-card:after{left:-50px;bottom:-70px;border-style:solid;opacity:.35}
+.hero-card h1{font-family:var(--serif);font-size:clamp(2rem,5vw,4rem);line-height:1.1;margin:0 0 12px}
+.hero-card p{font-size:1.08rem;max-width:680px;color:var(--muted)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:900;color:var(--maroon)}
+body.dark .eyebrow{color:var(--saffron)}
+.grid{display:grid;gap:16px}
+.two{grid-template-columns:repeat(2,1fr)}
+.three{grid-template-columns:repeat(3,1fr)}
+.four{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius);
+  padding:18px;box-shadow:var(--shadow-soft);
+}
+.card.frame{border:3px solid var(--maroon);outline:1px solid var(--saffron);outline-offset:6px}
+.card h3{margin:.2rem 0 .5rem;font-family:var(--serif);line-height:1.25}
+.card h4{margin:.2rem 0 .4rem}
+.muted{color:var(--muted)}
+.small{font-size:.88rem}
+.tiny{font-size:.78rem}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.spread{justify-content:space-between}
+.section{padding:24px 0}
+.section-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:26px 0 12px;flex-wrap:wrap}
+.section-title h2{font-family:var(--serif);margin:0;font-size:clamp(1.4rem,3vw,2.1rem)}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:rgba(244,162,97,.26);border:1px solid var(--border);font-size:.8rem;font-weight:800}
+.pill.filter{cursor:pointer;background:var(--white);transition:.15s ease}
+.pill.filter:hover{border-color:var(--maroon)}
+.pill.filter.active{background:linear-gradient(135deg,var(--maroon-2),var(--maroon));color:white;border-color:transparent}
+.progress{height:10px;border-radius:999px;background:rgba(122,31,43,.12);overflow:hidden}
+.progress>div{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--saffron),var(--maroon-2));transition:width .3s ease}
+.auto-bar{height:5px;border-radius:999px;background:rgba(122,31,43,.12);overflow:hidden;margin-top:8px}
+.auto-bar>div{height:100%;background:linear-gradient(90deg,var(--green),var(--saffron),var(--maroon-2));width:0%;transition:width .18s linear}
+.bar-wrap{height:12px;border-radius:999px;background:rgba(122,31,43,.12);overflow:hidden;margin-top:6px}
+.bar-wrap>div{height:100%;background:linear-gradient(90deg,var(--green),var(--saffron));border-radius:999px}
+.article-card{transition:transform .18s ease, box-shadow .18s ease}
+.article-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.article-card .thumb{height:104px;border-radius:18px;background:
+  radial-gradient(circle at 20% 20%, var(--saffron-2), transparent 35%),
+  linear-gradient(135deg, rgba(165,42,58,.8), rgba(122,31,43,.95));
+  display:grid;place-items:center;color:white;font-weight:900;margin-bottom:12px;overflow:hidden;font-size:1.8rem}
+.quiz-card .big{font-size:2rem;font-weight:900;line-height:1}
+.quiz-option{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border-radius:16px;border:1.5px solid var(--border);background:var(--cream);color:var(--ink);font-weight:700}
+.quiz-option:hover{border-color:var(--maroon)}
+.quiz-option.correct{background:rgba(47,107,95,.18);border-color:var(--green)}
+.quiz-option.wrong{background:rgba(165,42,58,.16);border-color:var(--maroon-2)}
+.feedback{margin-top:10px;padding:10px 12px;border-radius:14px;background:rgba(47,107,95,.12);border:1px solid var(--green)}
+.feedback.bad{background:rgba(165,42,58,.12);border-color:var(--maroon-2)}
+.result-card{
+  position:relative;width:1080px;height:1080px;max-width:none;padding:54px;border-radius:44px;color:white;
+  background:linear-gradient(145deg,#7a1f2b,#2b1a17 55%,#2f6b5f);
+  box-shadow:0 30px 80px rgba(0,0,0,.35);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;
+}
+.result-card:before{content:"ॐ";position:absolute;right:-30px;bottom:-40px;font-size:280px;opacity:.12;pointer-events:none}
+.result-card h2{margin:0;font-family:var(--serif);font-size:56px}
+.result-card .score{font-size:160px;font-weight:900;line-height:.9;text-align:center;text-shadow:0 12px 30px rgba(0,0,0,.35)}
+.result-card .msg{font-size:28px;text-align:center}
+.result-card .foot{font-size:20px;opacity:.9}
+.sticky-tools{position:sticky;top:88px;z-index:20}
+.theme-orb{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--border);background:var(--white);font-size:20px}
+.ad-slot{min-height:90px;border:1.5px dashed var(--border);border-radius:18px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.28);margin:16px 0}
+body.dark .ad-slot{background:rgba(255,255,255,.04)}
+.myth-card{min-height:340px;display:flex;flex-direction:column;justify-content:space-between;background:
+  radial-gradient(circle at 80% 10%, rgba(244,162,97,.45), transparent 35%),
+  var(--white);border:3px solid var(--maroon);border-radius:30px;padding:26px;box-shadow:var(--shadow)}
+.myth-label{font-weight:900;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+.myth-text{font-family:var(--serif);font-size:clamp(1.4rem,3.5vw,2.4rem);line-height:1.3;margin:18px 0}
+.touch-hint{color:var(--muted);font-size:.9rem}
+.story-photo{width:100%;max-height:260px;object-fit:cover;border-radius:18px;border:1px solid var(--border)}
+
+/* Sanatan Dharma Auto-Updating Feature Styles */
+.sanatan-banner{
+  position:relative;overflow:hidden;border:3px solid var(--gold);border-radius:26px;
+  padding:22px;background:
+    radial-gradient(circle at 90% 15%, rgba(244,162,97,.35), transparent 40%),
+    linear-gradient(135deg, #2b1a17, #7a1f2b 65%, #2f6b5f);
+  color:#fff8ed;box-shadow:var(--shadow);
+}
+.sanatan-banner .om-bg{
+  position:absolute;right:18px;top:-14px;font-size:150px;opacity:.11;pointer-events:none;font-family:var(--serif);
+}
+.sanatan-banner h2,.sanatan-banner h3,.sanatan-banner h4{color:#ffd8a8;font-family:var(--serif);margin:0 0 6px}
+.sanatan-banner .muted{color:rgba(255,248,237,.84)}
+.timeline{position:relative;padding-left:30px;display:grid;gap:16px}
+.timeline:before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:4px;border-radius:999px;
+  background:linear-gradient(180deg,var(--gold),var(--maroon-2),var(--green));
+}
+.tl-item{
+  position:relative;background:var(--white);border:1.5px solid var(--border);border-radius:20px;
+  padding:16px 18px;box-shadow:var(--shadow-soft);cursor:pointer;transition:.2s ease;
+}
+.tl-item:before{
+  content:"";position:absolute;left:-27px;top:22px;width:16px;height:16px;border-radius:50%;
+  background:var(--cream);border:4px solid var(--maroon);transition:.2s ease;
+}
+.tl-item:hover{transform:translateX(4px);border-color:var(--maroon)}
+.tl-item.active{
+  border-color:var(--gold);border-width:2.5px;
+  background:linear-gradient(135deg, rgba(244,162,97,.15), transparent 55%), var(--white);
+  box-shadow:var(--shadow);
+}
+.tl-item.active:before{background:var(--saffron);border-color:var(--maroon);transform:scale(1.25)}
+.tl-era{font-size:.76rem;font-weight:900;letter-spacing:.08em;color:var(--maroon);text-transform:uppercase}
+body.dark .tl-item.active .tl-era, body.dark .tl-era{color:var(--saffron)}
+.yuga-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.yuga-box{
+  border:1.5px solid var(--border);border-radius:18px;padding:14px;background:var(--white);position:relative;overflow:hidden;
+}
+.yuga-box.current{border:2.5px solid var(--gold);box-shadow:var(--shadow-soft)}
+.yuga-box .tag{font-size:.72rem;font-weight:900;color:var(--green)}
+.quote-real-card{
+  position:relative;border-radius:20px;padding:18px;border:2px solid var(--border);
+  background:linear-gradient(145deg, rgba(244,162,97,.12), transparent 55%), var(--white);
+  box-shadow:var(--shadow-soft);transition:transform .18s ease;
+}
+.quote-real-card:hover{transform:translateY(-2px);border-color:var(--gold)}
+.quote-sanskrit{font-family:var(--serif);font-size:1.15rem;color:var(--maroon);line-height:1.45;margin:0 0 6px}
+body.dark .quote-sanskrit{color:var(--saffron-2)}
+.quote-author{font-weight:800;font-size:.86rem;color:var(--green)}
+body.dark .quote-author{color:#8be2d1}
+.auto-log{max-height:240px;overflow:auto;display:grid;gap:8px;padding-right:4px}
+.auto-log-item{
+  border-left:3px solid var(--gold);padding:8px 12px;border-radius:10px;
+  background:rgba(244,162,97,.11);font-size:.84rem;
+}
+
+form .field{display:grid;gap:6px;margin:10px 0}
+form label{font-weight:800}
+form input,form select,form textarea{width:100%;border:1.5px solid var(--border);border-radius:14px;padding:11px 12px;background:var(--white);color:var(--ink)}
+form textarea{min-height:110px;resize:vertical}
+.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.admin-list{max-height:360px;overflow:auto;border:1px solid var(--border);border-radius:18px;padding:10px;background:rgba(255,255,255,.35)}
+body.dark .admin-list{background:rgba(255,255,255,.04)}
+.admin-item{border:1px solid var(--border);border-radius:14px;padding:10px;margin:8px 0;background:var(--white)}
+.toast{
+  position:fixed;right:16px;bottom:16px;z-index:999;background:var(--maroon);color:white;
+  padding:12px 16px;border-radius:16px;box-shadow:var(--shadow);opacity:0;transform:translateY(10px);pointer-events:none;transition:.2s ease
+}
+.toast.show{opacity:1;transform:none}
+footer{border-top:3px solid var(--maroon);margin-top:40px;padding:26px 0;color:var(--muted)}
+footer .frame{border-style:dashed}
+@media (max-width:900px){
+  .hero-grid,.two,.three,.four,.admin-grid,.yuga-grid{grid-template-columns:1fr}
+  .header-inner{flex-wrap:wrap;padding:10px 0}
+  .main-nav{order:3;flex-basis:100%}
+  .controls{margin-left:auto}
+  .sticky-tools{position:static}
+  .result-card{width:100%;height:auto}
+}
+@media (max-width:520px){
+  .brand span{display:none}
+  .hero-card{padding:22px;border-radius:24px}
+  .card{padding:15px}
+  .timeline{padding-left:24px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#home" data-nav="home"><span class="brand-mark">म</span><span>Mithila Chronicle</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button data-nav="home" class="active" data-i18n="nav.home">गृह</button>
+      <button data-nav="sanatan" data-i18n="nav.sanatan">सनातन इतिहास</button>
+      <button data-nav="articles" data-i18n="nav.articles">विचार र जागरण</button>
+      <button data-nav="quiz" data-i18n="nav.quiz">क्विज</button>
+      <button data-nav="stories" data-i18n="nav.stories">हाम्रो माटो, हाम्रो कथा</button>
+      <button data-nav="cards" data-i18n="nav.cards">स्टाटस र विचार कार्ड</button>
+      <button data-nav="words" data-i18n="nav.words">शब्द</button>
+      <button data-nav="festivals" data-i18n="nav.festivals">पर्व</button>
+      <button data-nav="myth" data-i18n="nav.myth">मिथ्या vs तथ्य</button>
+      <button data-nav="ask" data-i18n="nav.ask">Ask a Buzurg</button>
+      <button data-nav="admin" data-i18n="nav.admin">Admin</button>
+    </nav>
+    <div class="controls">
+      <select id="langSelect" aria-label="Language">
+        <option value="ne">नेपाली</option>
+        <option value="mai">मैथिली</option>
+        <option value="en">English</option>
+      </select>
+      <button id="darkToggle" class="theme-orb" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HOME PAGE -->
+  <section id="page-home" class="page active">
+    <div class="container hero">
+      <div class="hero-grid">
+        <div class="hero-card frame">
+          <div class="eyebrow">Mithila · Maithili · Sanatan Dharma · Nepal</div>
+          <h1>संस्कृति कथा स्मरण, सनातन इतिहास र सामुदायिक कथाको नयाँ स्थान।</h1>
+          <p>चहथ, जितिया, मिथिला इतिहास, सनातन धर्मको आदिदेखि अनन्तसम्मको यात्रा र स्थानीय कथाहरूलाई नेपाली, मैथिली र अंग्रेजीमा जोगाउनुहोस्।</p>
+          <div class="hero-actions">
+            <button class="primary" data-nav="sanatan">ॐ सनातन इतिहास (Live)</button>
+            <button class="gold" data-nav="quiz">Heritage Quiz खेल्नुहोस्</button>
+            <button class="ghost" data-nav="stories">कथा Submit गर्नुहोस्</button>
+          </div>
+        </div>
+        <div class="grid">
+          <div class="card frame">
+            <div class="row spread">
+              <h4>आजको वास्तविक उद्धरण</h4>
+              <span class="live-badge"><span class="live-dot"></span>Auto</span>
+            </div>
+            <p id="dailyQuote" class="quote-sanskrit" style="margin-top:8px">“कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।”</p>
+            <p id="dailyQuoteMeta" class="tiny muted" style="margin:0 0 8px">— श्रीमद्भगवद्गीता (२.४७)</p>
+            <div class="row spread"><span class="pill">Streak</span><span>🔥 <strong id="streakCount">0</strong> दिन</span></div>
+          </div>
+          <div class="card">
+            <h4>हप्ताको बहस</h4>
+            <p class="small muted">“सामुदायिक संस्कृति जोगाउन सबैभन्दा ठूलो भूमिका कसको?”</p>
+            <div id="debatePoll" class="grid"></div>
+          </div>
+          <div class="ad-slot">Advertisement slot — lazy loaded</div>
+        </div>
+      </div>
+
+      <!-- LIVE SANATAN AUTO-UPDATE SPOTLIGHT -->
+      <div class="section">
+        <div class="sanatan-banner">
+          <div class="om-bg">ॐ</div>
+          <div class="row spread" style="position:relative;z-index:1">
+            <div>
+              <span class="live-badge" id="homeSanatanBadge" style="background:rgba(255,255,255,.15);color:#ffd8a8;border-color:#ffd8a8"><span class="live-dot" style="background:#ffd8a8"></span>Auto-Updating Chronicle</span>
+              <h3 style="margin-top:8px">सनातन धर्मको अनन्त यात्रा — <span id="homeEpochTitle">सृष्टि र नासदीय सूक्त</span></h3>
+              <p id="homeEpochDesc" class="muted small" style="max-width:740px;margin:4px 0 10px">...</p>
+              <div class="row">
+                <span class="pill" style="background:rgba(255,216,168,.2);color:#fff8ed;border-color:rgba(255,216,168,.35)" id="homeEpochEra">आदि काल</span>
+                <span class="tiny" id="homeSanatanTime" style="opacity:.85"></span>
+              </div>
+            </div>
+            <button class="gold small" data-nav="sanatan">पूर्ण इतिहास हेर्नुहोस् →</button>
+          </div>
+          <div class="auto-bar" style="position:relative;z-index:1;margin-top:12px;background:rgba(255,255,255,.2)">
+            <div id="homeAutoProgress"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-title"><h2>आजका प्रमुख लेख</h2><button class="ghost small" data-nav="articles">सबै देख्नुहोस्</button></div>
+      <div id="homeArticles" class="grid three"></div>
+
+      <div class="section">
+        <div class="section-title"><h2>प्रसिद्ध वास्तविक उद्धरणहरू (Real Quotes)</h2><button class="ghost small" data-nav="cards">कार्ड बनाउनुहोस्</button></div>
+        <div id="homeRealQuotes" class="grid three"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-title"><h2>ट्रेन्डिङ क्विज</h2><button class="ghost small" data-nav="quiz">सबै क्विज</button></div>
+        <div id="homeQuizzes" class="grid three"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-title"><h2>पर्व गणना</h2><button class="ghost small" data-nav="festivals">पर्व हब</button></div>
+        <div id="homeFestivals" class="grid four"></div>
+      </div>
+
+      <div class="section card frame">
+        <h4>न्यूज़लेटर</h4>
+        <p class="muted">साप्ताहिक कथा, सनातन इतिहास अपडेट, क्विज र संस्कृति समाचार पाइं।</p>
+        <form id="newsletterForm" class="row">
+          <input type="email" placeholder="your@example.com" aria-label="Email" required style="flex:1;min-width:220px;border:1.5px solid var(--border);border-radius:14px;padding:11px;background:var(--white);color:var(--ink)">
+          <button class="primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW: SANATAN DHARMA HISTORY (AUTO-UPDATING) -->
+  <section id="page-sanatan" class="page">
+    <div class="container section">
+      <div class="section-title">
+        <div>
+          <div class="eyebrow">Start to Ending · आदिदेखि अनन्त चक्र</div>
+          <h2>सनातन धर्मको इतिहास (Auto-Updating Timeline)</h2>
+        </div>
+        <div class="row">
+          <span class="live-badge" id="sanatanLiveBadge"><span class="live-dot"></span>Auto-Update ON</span>
+          <button id="toggleAutoUpdate" class="gold small">Pause Auto</button>
+          <button id="manualRefreshSanatan" class="ghost small">↻ Update Now</button>
+          <button class="ghost small" data-nav="home">← गृह</button>
+        </div>
+      </div>
+
+      <!-- Featured Active Epoch Banner -->
+      <div class="sanatan-banner" style="margin-bottom:18px">
+        <div class="om-bg">ॐ</div>
+        <div class="row spread" style="position:relative;z-index:1;align-items:flex-start">
+          <div style="flex:1;min-width:260px">
+            <div class="row" style="margin-bottom:6px">
+              <span class="pill" style="background:rgba(255,216,168,.24);color:#fff8ed;border-color:rgba(255,216,168,.4)" id="featuredEra">आदि काल</span>
+              <span class="pill" style="background:rgba(47,107,95,.45);color:#fff8ed;border-color:rgba(255,255,255,.3)" id="featuredStage">सुरुवात (Start)</span>
+            </div>
+            <h2 id="featuredTitle" style="font-size:clamp(1.4rem,3vw,2.2rem)">सृष्टि र नासदीय सूक्त</h2>
+            <p id="featuredDesc" class="muted" style="max-width:740px"></p>
+            <div class="row small" style="margin-top:8px">
+              <span><strong>मुख्य ग्रन्थ:</strong> <span id="featuredScriptures"></span></span>
+              <span>·</span>
+              <span><strong>प्रमुख पात्र / ऋषि:</strong> <span id="featuredFigures"></span></span>
+            </div>
+          </div>
+          <div class="card" style="background:rgba(255,248,237,.12);border-color:rgba(255,216,168,.35);color:#fff8ed;min-width:230px;max-width:300px">
+            <div class="tiny" style="text-transform:uppercase;letter-spacing:.1em;color:#ffd8a8;font-weight:900">प्रत्यक्ष श्लोक / उद्धरण</div>
+            <p id="featuredQuote" style="font-family:var(--serif);font-size:1.05rem;margin:6px 0"></p>
+            <div id="featuredQuoteSrc" class="tiny" style="opacity:.9"></div>
+          </div>
+        </div>
+        <div class="auto-bar" style="position:relative;z-index:1;background:rgba(255,255,255,.2)">
+          <div id="sanatanAutoProgress"></div>
+        </div>
+        <div class="row spread tiny" style="position:relative;z-index:1;margin-top:6px;opacity:.9">
+          <span id="sanatanLastUpdated">पछिल्लो अटो-अपडेट: अहिले</span>
+          <span>अर्को अपडेट: <strong id="sanatanCountdown">8</strong>s</span>
+        </div>
+      </div>
+
+      <!-- Yuga Cycle Tracker -->
+      <div class="card frame" style="margin-bottom:18px">
+        <div class="row spread">
+          <h4>चतुर्युग चक्र (Yuga Cycle — Start to Renewal)</h4>
+          <span class="tiny muted" id="liveClock"></span>
+        </div>
+        <div id="yugaGrid" class="yuga-grid" style="margin-top:10px"></div>
+      </div>
+
+      <!-- Filters -->
+      <div class="row" id="sanatanFilters" style="margin-bottom:14px">
+        <button class="pill filter active" data-era-filter="all">सबै युग (All)</button>
+        <button class="pill filter" data-era-filter="creation">आदि / सृष्टि</button>
+        <button class="pill filter" data-era-filter="vedic">वैदिक काल</button>
+        <button class="pill filter" data-era-filter="epics">इतिहास / रामायण-महाभारत</button>
+        <button class="pill filter" data-era-filter="classical">दर्शन र स्वर्णकाल</button>
+        <button class="pill filter" data-era-filter="bhakti">भक्ति र मिथिला</button>
+        <button class="pill filter" data-era-filter="modern">आधुनिक काल</button>
+        <button class="pill filter" data-era-filter="future">अन्त्य र पुनः सृष्टि</button>
+      </div>
+
+      <!-- Main Split: Timeline + Real Quotes & Auto-Update Log -->
+      <div class="grid two" style="grid-template-columns:1.35fr .65fr;align-items:start">
+        <div id="sanatanTimeline" class="timeline"></div>
+        <div class="grid sticky-tools">
+          <div class="card">
+            <div class="row spread">
+              <h4>प्रमुख वास्तविक उद्धरण (Live)</h4>
+              <button class="ghost small" id="nextRealQuote">अर्को →</button>
+            </div>
+            <div id="sanatanQuoteBox" class="quote-real-card" style="margin-top:10px"></div>
+          </div>
+          <div class="card">
+            <div class="row spread">
+              <h4>Auto-Update Feed</h4>
+              <span class="pill" id="feedCountPill">0 अपडेट</span>
+            </div>
+            <p class="tiny muted" style="margin:4px 0 8px">प्रत्येक अटो-अपडेटमा नयाँ ऐतिहासिक तथ्य र युग स्थिति यहाँ थपिन्छ।</p>
+            <div id="autoUpdateLog" class="auto-log"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full Real Quotes Collection -->
+      <div class="section">
+        <div class="section-title">
+          <h2>सनातन धर्म र मिथिलाका वास्तविक उद्धरण संग्रह</h2>
+          <span class="pill">प्रामाणिक स्रोत सहित</span>
+        </div>
+        <div id="sanatanRealQuotesGrid" class="grid three"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section id="page-articles" class="page">
+    <div class="container section">
+      <div class="section-title"><h2>विचार र जागरण</h2><button class="ghost small" data-nav="home">← गृह</button></div>
+      <div id="articleList" class="grid three"></div>
+      <div id="articleDetail" hidden></div>
+    </div>
+  </section>
+
+  <section id="page-article" class="page">
+    <div class="container section">
+      <button class="ghost small" onclick="showPage('articles')">← लेखहरू</button>
+      <div id="articleDetailFull"></div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="page-quiz" class="page">
+    <div class="container section">
+      <div class="section-title"><h2>संस्कार र पहिचान क्विज</h2><button class="ghost small" data-nav="home">← गृह</button></div>
+      <div id="quizList" class="grid three"></div>
+      <div id="quizRunner" hidden>
+        <div class="card frame">
+          <div class="row spread"><strong id="quizTitle"></strong><span id="quizProgress" class="pill"></span></div>
+          <div class="progress" style="margin:10px 0"><div id="quizBar" style="width:0%"></div></div>
+          <h3 id="questionText"></h3>
+          <div id="questionOptions" class="grid"></div>
+          <div id="quizFeedback" class="feedback" hidden></div>
+          <div class="row spread" style="margin-top:12px">
+            <span class="tiny muted" id="scoreSoFar"></span>
+            <button id="nextQuestion" class="primary" hidden>अर्को प्रश्न</button>
+          </div>
+        </div>
+      </div>
+      <div id="quizResult" hidden></div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="page-stories" class="page">
+    <div class="container section">
+      <div class="section-title"><h2>हाम्रो माटो, हाम्रो कथा</h2><button class="ghost small" data-nav="home">← गृह</button></div>
+      <div class="grid two">
+        <div class="card frame">
+          <h4>गाउँको कथा</h4>
+          <p class="muted">नाम, गाउँ, कथा र सम्भवतः फोटो। Admin ले approve गरेपछि Gaon Wall मा देखाइनेछ।</p>
+          <form id="storyForm">
+            <div class="field"><label for="storyName">नाम</label><input id="storyName" required placeholder="तपाईंको नाम"></div>
+            <div class="field"><label for="storyVillage">गाउँ / वडा</label><input id="storyVillage" required placeholder="जस्तै: जितापुर, सुनसरी"></div>
+            <div class="field"><label for="storyText">कथा</label><textarea id="storyText" required placeholder="स्थानीय कथा, स्मरण वा परम्परा लेख्नुहोस्..."></textarea></div>
+            <div class="field"><label for="storyPhoto">फोटो (optional)</label><input id="storyPhoto" type="file" accept="image/*"></div>
+            <button class="primary" type="submit">Submit गर्नुहोस्</button>
+          </form>
+        </div>
+        <div>
+          <div class="card">
+            <h4>Gaon Wall</h4>
+            <div id="storiesList" class="grid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE CARDS -->
+  <section id="page-cards" class="page">
+    <div class="container section">
+      <div class="section-title"><h2>स्टाटस र विचार कार्ड</h2><button class="ghost small" data-nav="home">← गृह</button></div>
+      <div class="grid two">
+        <div class="card frame">
+          <h4>कार्ड बनाउनुहोस्</h4>
+          <div class="field"><label for="quoteTemplate">Template</label><select id="quoteTemplate"><option value="classic">Classic Mithila border</option><option value="modern">Modern arch</option><option value="folk">Folk motif</option></select></div>
+          <div class="field"><label for="quoteTextInput">विचार / quote</label><textarea id="quoteTextInput">“कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।” — श्रीमद्भगवद्गीता (२.४७)</textarea></div>
+          <div class="field"><label for="quoteBg">Background</label><select id="quoteBg"><option value="#7a1f2b">Maroon</option><option value="#f4a261">Saffron</option><option value="#fff8ed">Cream</option><option value="#2f6b5f">Green</option></select></div>
+          <div class="row">
+            <button class="ghost small" data-quote-size="1:1">1:1</button>
+            <button class="ghost small" data-quote-size="9:16">9:16</button>
+            <button id="downloadQuote" class="gold small">Download PNG</button>
+          </div>
+          <div style="overflow:auto;margin-top:12px">
+            <div id="quotePreview" class="result-card" style="width:520px;height:420px;margin:auto;color:var(--ink);background:linear-gradient(145deg,#f4a261,#fff8ed);border:12px solid #7a1f2b;font-size:30px;text-align:center;justify-content:center;padding:34px"></div>
+          </div>
+        </div>
+        <div class="card">
+          <h4>वास्तविक विचार कार्ड संग्रह (Real Quotes)</h4>
+          <p class="tiny muted">कुनै पनि कार्डमा क्लिक गरेर माथि सम्पादन गर्नुहोस्।</p>
+          <div id="quoteGallery" class="grid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORDS -->
+  <section id="page-words" class="page">
+    <div class="container section">
+      <div class="section-title"><h2>Maithili Word of the Day</h2><button class="ghost small" data-nav="home">← गृह</button></div>
+      <div class="grid two">
+        <div class="card frame">
+          <div class="eyebrow">Word of the day</div>
+          <h2 id="wordToday" style="font-family:var(--serif);font-size:2.4rem"></h2>
+          <p id="wordMeaning" class="muted"></p>
+          <p id="wordExample"></p>
+          <div class="row">
+            <button id="speakWord" class="gold small">🔊 Audio</button>
+            <button id="shareWord" class="ghost small">Share</button>
+          </div>
+        </div>
+        <div class="card">
+          <h4>Archive</h4>
+          <div id="wordArchive" class="admin-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FESTIVALS -->
+  <section id="page-festivals" class="page">
+    <div class="container section">
+      <div class="section-title"><h2>Festival Hub</h2><button class="ghost small" data-nav="home">← गृह</button></div>
+      <div id="festivalGrid" class="grid four"></div>
+    </div>
+  </section>
+
+  <!-- MYTH VS FACT -->
+  <section id="page-myth" class="page">
+    <div class="container section">
+      <div class="section-title"><h2>Myth vs Fact</h2><button class="ghost small" data-nav="home">← गृह</button></div>
+      <div class="grid two">
+        <div class="card">
+          <h4>Swipe गर्नुहोस्</h4>
+          <div id="mythCard" class="myth-card"></div>
+          <div class="row spread" style="margin-top:10px">
+            <button id="mythPrev" class="ghost small">← अघिल्लो</button>
+            <span id="mythCount" class="pill"></span>
+            <button id="mythNext" class="ghost small">अर्को →</button>
+          </div>
+          <p class="tiny muted">मोबाइलमा बाँया/दायाँ स्वाइप गर्न सकिन्छ।</p>
+        </div>
+        <div class="card">
+          <h4>क्यानोनिक कथा</h4>
+          <p class="muted">यो पेज लोक-संस्कृतिको सामान्य बुझाइलाई तथ्यसँग जोड्न मद्दत गर्छ। स्थानीय परम्परा अनुसार फरक हुनसक्छ।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ASK A BUZURG -->
+  <section id="page-ask" class="page">
+    <div class="container section">
+      <div class="section-title"><h2>Ask a Buzurg</h2><button class="ghost small" data-nav="home">← गृह</button></div>
+      <div class="grid two">
+        <div class="card frame">
+          <h4>सोध्नुहोस्</h4>
+          <form id="askForm">
+            <div class="field"><label for="askName">नाम (optional)</label><input id="askName" placeholder="नाम"></div>
+            <div class="field"><label for="askQuestion">प्रश्न</label><textarea id="askQuestion" required placeholder="संस्कृति र परम्पराबारे प्रश्न..."></textarea></div>
+            <button class="primary" type="submit">पेश गर्नुहोस्</button>
+          </form>
+        </div>
+        <div class="card">
+          <h4>जवाफ दिएका प्रश्न</h4>
+          <div id="qaList" class="admin-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMIN -->
+  <section id="page-admin" class="page">
+    <div class="container section">
+      <div class="section-title"><h2>Admin Dashboard</h2><button class="ghost small" data-nav="home">← गृह</button></div>
+      <div id="adminContent" hidden>
+        <div class="card">
+          <p>Admin login: <strong>admin / admin123</strong>. यो demo स्थानमा स्थानीय सेभर हुन्छ। Firebase Auth सँग जोड्न .env/config र Firestore rules प्रयोग गर्नुहोस्।</p>
+        </div>
+        <div class="admin-grid" style="margin-top:16px">
+          <div class="card">
+            <h4>लेख CRUD</h4>
+            <form id="adminArticleForm">
+              <input type="hidden" id="adminArticleId">
+              <div class="field"><input id="adminArticleTitle" placeholder="शीर्षक" required></div>
+              <div class="field"><input id="adminArticleCategory" placeholder="क्याटेगोरी"></div>
+              <div class="field"><textarea id="adminArticleExcerpt" placeholder="छोटो अवलोकन"></textarea></div>
+              <div class="field"><textarea id="adminArticleBody" placeholder="पूर्ण शरीर"></textarea></div>
+              <button class="primary" type="submit">Save</button>
+            </form>
+            <div id="adminArticles" class="admin-list"></div>
+          </div>
+          <div class="card">
+            <h4>क्विज CRUD / Hook Generator</h4>
+            <div class="field"><textarea id="hookInput" placeholder="Article text here..."></textarea></div>
+            <button id="generateHooks" class="gold small">Generate 3 Facebook hooks</button>
+            <div id="hookOutput" class="small"></div>
+            <details style="margin-top:10px"><summary>Add quiz</summary>
+              <div class="field"><textarea id="quizImport" placeholder="QUIZ:Title&#10;Q|o1|o2|o3|o4|answerIndex|explanation"></textarea></div>
+              <button id="importQuiz" class="ghost small">Import quiz</button>
+            </details>
+            <div id="adminQuizzes" class="admin-list"></div>
+          </div>
+          <div class="card">
+            <h4>Quote cards CRUD</h4>
+            <form id="adminCardForm">
+              <div class="field"><input id="adminCardText" placeholder="quote text" required></div>
+              <div class="field"><input id="adminCardAuthor" placeholder="स्रोत / लेखक (optional)"></div>
+              <div class="field"><select id="adminCardBg"><option value="#7a1f2b">Maroon</option><option value="#f4a261">Saffron</option><option value="#fff8ed">Cream</option><option value="#2f6b5f">Green</option></select></div>
+              <button class="primary" type="submit">Add card</button>
+            </form>
+            <div id="adminCards" class="admin-list"></div>
+          </div>
+          <div class="card">
+            <h4>Words CRUD</h4>
+            <form id="adminWordForm">
+              <div class="field"><input id="adminWord" placeholder="word" required></div>
+              <div class="field"><input id="adminWordMeaning" placeholder="meaning" required></div>
+              <div class="field"><textarea id="adminWordExample" placeholder="example"></textarea></div>
+              <button class="primary" type="submit">Add word</button>
+            </form>
+            <div id="adminWords" class="admin-list"></div>
+          </div>
+          <div class="card">
+            <h4>Story approvals / Polls</h4>
+            <div id="adminStories" class="admin-list"></div>
+            <div id="adminPolls" class="admin-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="card frame" style="margin-bottom:16px">
+      <strong>Analytics & ads ready</strong>
+      <p class="tiny muted">Set <code>window.MITHILA_GA_ID</code> for Google Analytics and <code>window.ADSENSE_CLIENT</code> for lazy AdSense loading. Ad slots load when visible.</p>
+    </div>
+    <div class="row spread">
+      <span>© 2026 Mithila Chronicle</span>
+      <span>सनातन · मिथिला · मधेश · समुदाय</span>
+    </div>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>
+(function(){
+  const $ = (s, r=document)=>r.querySelector(s);
+  const $$ = (s, r=document)=>Array.from(r.querySelectorAll(s));
+  const LS = {
+    get(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+    set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} },
+    remove(k){ try{ localStorage.removeItem(k); }catch(e){} }
+  };
+  const toastEl = $('#toast');
+  function toast(msg){ toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(window.__toastT); window.__toastT = setTimeout(()=>toastEl.classList.remove('show'), 2400); }
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(()=>toast('Copied!')).catch(()=>toast('Copy failed'));
+    } else { toast('Copy failed'); }
+  }
+  window.copyText = copyText;
+
+  // REAL, ATTRIBUTED SANATAN DHARMA & MITHILA QUOTES
+  const realQuotes = [
+    {
+      id:'rq1',
+      text:'कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।',
+      meaning:'तिमीलाई कर्म गर्ने मात्र अधिकार छ, फलमा कहिल्यै होइन। (You have the right to work only, never to its fruits.)',
+      author:'श्रीमद्भगवद्गीता (२.४७)',
+      bg:'#7a1f2b'
+    },
+    {
+      id:'rq2',
+      text:'असतो मा सद्गमय। तमसो मा ज्योतिर्गमय। मृत्योर्मा अमृतं गमय।',
+      meaning:'मलाई असत्यबाट सत्यतिर, अन्धकारबाट ज्योतिर र मृत्युबाट अमरतातिर लैजाऊ।',
+      author:'बृहदारण्यक उपनिषद (१.३.२८)',
+      bg:'#2f6b5f'
+    },
+    {
+      id:'rq3',
+      text:'सत्यमेव जयते नानृतम्।',
+      meaning:'सत्यकै सधैं विजय हुन्छ, असत्यको कहिल्यै होइन। (Truth alone triumphs.)',
+      author:'मुण्डक उपनिषद (३.१.६)',
+      bg:'#7a1f2b'
+    },
+    {
+      id:'rq4',
+      text:'एकं सद्विप्रा बहुधा वदन्ति।',
+      meaning:'सत्य एउटै छ, ज्ञानीहरूले त्यसलाई अनेक नामले पुकार्छन्।',
+      author:'ऋग्वेद (१.१६४.४६)',
+      bg:'#f4a261'
+    },
+    {
+      id:'rq5',
+      text:'वसुधैव कुटुम्बकम्।',
+      meaning:'समग्र पृथ्वी नै एउटा परिवार हो। (The whole world is one family.)',
+      author:'महाउपनिषद (६.७१)',
+      bg:'#2f6b5f'
+    },
+    {
+      id:'rq6',
+      text:'जननी जन्मभूमिश्च स्वर्गादपि गरीयसी।',
+      meaning:'आमा र जन्मभूमि स्वर्गभन्दा पनि श्रेष्ठ हुन्छन्।',
+      author:'वाल्मीकि रामायण',
+      bg:'#7a1f2b'
+    },
+    {
+      id:'rq7',
+      text:'उठ्नुहोस्, जाग्नुहोस् र लक्ष्य प्राप्त नभएसम्म नरोक्नुहोस्।',
+      meaning:'उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत। (Arise, awake, and stop not till the goal is reached.)',
+      author:'स्वामी विवेकानन्द (कठोपनिषदबाट प्रेरित)',
+      bg:'#f4a261'
+    },
+    {
+      id:'rq8',
+      text:'योगश्चित्तवृत्तिनिरोधः।',
+      meaning:'मनका अस्थिर वृत्तिहरूलाई स्थिर र शान्त पार्नु नै योग हो।',
+      author:'महर्षि पतञ्जलि (योगसूत्र १.२)',
+      bg:'#fff8ed'
+    },
+    {
+      id:'rq9',
+      text:'मातृदेवो भव, पितृदेवो भव, आचार्यदेवो भव, अतिथिदेवो भव।',
+      meaning:'आमा, बुबा, गुरु र अतिथिलाई देवता समान मान।',
+      author:'तैत्तिरीय उपनिषद (१.११.२)',
+      bg:'#2f6b5f'
+    },
+    {
+      id:'rq10',
+      text:'ब्रह्म सत्यं जगन्मिथ्या जीवो ब्रह्मैव नापरः।',
+      meaning:'ब्रह्म मात्र सत्य हो, जगत परिवर्तनशील छ, र जीव ब्रह्मभन्दा भिन्न होइन।',
+      author:'आदि शंकराचार्य (विवेकचूडामणि)',
+      bg:'#7a1f2b'
+    },
+    {
+      id:'rq11',
+      text:'आ नो भद्राः क्रतवो यन्तु विश्वतः।',
+      meaning:'हामीतिर संसारका चारै दिशाबाट शुभ र कल्याणकारी विचारहरू आऊन्।',
+      author:'ऋग्वेद (१.८९.१)',
+      bg:'#fff8ed'
+    },
+    {
+      id:'rq12',
+      text:'धर्मो रक्षति रक्षितः।',
+      meaning:'जसले धर्मको रक्षा गर्छ, धर्मले उसकै रक्षा गर्छ।',
+      author:'महाभारत (वनपर्व ३१३.१२८)',
+      bg:'#f4a261'
+    }
+  ];
+
+  // SANATAN DHARMA HISTORY TIMELINE (FROM CREATION / START TO ENDING & RENEWAL)
+  const sanatanTimelineData = [
+    {
+      id:'t1',
+      cat:'creation',
+      stage:'सुरुवात (Start)',
+      era:'आदि काल · अनादि सृष्टि',
+      title:'ब्रह्माण्डको उद्भव र नासदीय सूक्त',
+      desc:'सनातन दर्शन अनुसार समय रेखीय होइन, चक्रीय (Cyclic) हो। सृष्टिको सुरुवात ॐ (प्रणव नाद) र ब्रह्माण्डीय ऊर्जाबाट भयो। ऋग्वेदको नासदीय सूक्तले "सृष्टि अघि न सत् थियो न असत्" भन्दै गहिरो दार्शनिक प्रश्नबाट ब्रह्माण्डको कथा सुरु गर्छ।',
+      scriptures:'ऋग्वेद (नासदीय सूक्त), हिरण्यगर्भ सूक्त',
+      figures:'परब्रह्म, ब्रह्मा, विष्णु, महेश',
+      quote:'आसीत् तमः तमसा गूढमग्रे प्रकेतं सलिलं सर्वमा इदम्।',
+      quoteSrc:'ऋग्वेद (१०.१२९.३)'
+    },
+    {
+      id:'t2',
+      cat:'vedic',
+      stage:'ज्ञानको उदय',
+      era:'प्रारम्भिक वैदिक काल (ई.पू. ~१५०० वा प्राचीन)',
+      title:'चार वेद र सप्तऋषि परम्परा',
+      desc:'श्रुति परम्पराबाट ऋग्वेद, यजुर्वेद, सामवेद र अथर्ववेदको संकलन भयो। सप्तऋषिहरूले यज्ञ, प्रकृति-पूजा (अग्नि, सूर्य, वरुण, उषा) र सामाजिक ऋत (ब्रह्माण्डीय व्यवस्था) को नियम स्थापना गरे।',
+      scriptures:'ऋग्वेद, यजुर्वेद, सामवेद, अथर्ववेद',
+      figures:'विश्वामित्र, वशिष्ठ, भारद्वाज, वेदव्यास',
+      quote:'एकं सद्विप्रा बहुधा वदन्ति।',
+      quoteSrc:'ऋग्वेद (१.१६४.४६)'
+    },
+    {
+      id:'t3',
+      cat:'vedic',
+      stage:'दार्शनिक उत्कर्ष',
+      era:'उत्तर वैदिक / उपनिषद काल',
+      title:'उपनिषद र आत्म-ज्ञानको क्रान्ति',
+      desc:'आरण्यक र उपनिषदहरूले बाह्य अनुष्ठानबाट आन्तरिक आत्म-अन्वेषण (आत्मा र ब्रह्मको एकता) तिर समाजलाई डोर्याए। यही समयमा मिथिलाका राजा जनकको दरबारमा याज्ञवल्क्य र गार्गी बीच ऐतिहासिक दार्शनिक शास्त्रार्थ भयो।',
+      scriptures:'ईश, केन, कठ, मुण्डक, बृहदारण्यक उपनिषद',
+      figures:'महर्षि याज्ञवल्क्य, विदुषी गार्गी, राजर्षि जनक',
+      quote:'असतो मा सद्गमय। तमसो मा ज्योतिर्गमय।',
+      quoteSrc:'बृहदारण्यक उपनिषद (१.३.२८)'
+    },
+    {
+      id:'t4',
+      cat:'epics',
+      stage:'त्रेता युग · इतिहास',
+      era:'रामायण काल',
+      title:'मिथिला, जानकी र मर्यादा पुरुषोत्तम श्रीराम',
+      desc:'रामायणले पारिवारिक मूल्य, सत्य, कर्तव्य र आदर्श राज्य (रामराज्य) को आधार दियो। मिथिलाकी पुत्री माता सीता र अयोध्याका श्रीरामको विवाहले नेपाल-भारतको सांस्कृतिक र आध्यात्मिक एकतालाई अमर बनायो।',
+      scriptures:'वाल्मीकि रामायण, अध्यात्म रामायण',
+      figures:'श्रीराम, माता सीता (जानकी), महर्षि वाल्मीकि, हनुमान',
+      quote:'जननी जन्मभूमिश्च स्वर्गादपि गरीयसी।',
+      quoteSrc:'वाल्मीकि रामायण'
+    },
+    {
+      id:'t5',
+      cat:'epics',
+      stage:'द्वापर युग · इतिहास',
+      era:'महाभारत र गीता काल',
+      title:'कुरुक्षेत्र र श्रीमद्भगवद्गीताको अमर सन्देश',
+      desc:'धर्म र अधर्मको महासंग्राम कुरुक्षेत्रमा भगवान श्रीकृष्णले अर्जुनलाई निष्काम कर्मयोग, भक्तियोग र ज्ञानयोगको उपदेश दिनुभयो। यही समयमा वेदव्यासले महाभारत, १८ पुराण र वेदहरूको वर्गीकरण गर्नुभयो।',
+      scriptures:'महाभारत, श्रीमद्भगवद्गीता, श्रीमद्भागवत पुराण',
+      figures:'भगवान श्रीकृष्ण, वेदव्यास, अर्जुन, युधिष्ठिर, भीष्म',
+      quote:'कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।',
+      quoteSrc:'श्रीमद्भगवद्गीता (२.४७)'
+    },
+    {
+      id:'t6',
+      cat:'classical',
+      stage:'शास्त्रीय स्वर्णकाल',
+      era:'षड्दर्शन र पुराण काल (ई.पू. ५०० – ई. ६००)',
+      title:'छ दर्शन, आयुर्वेद, योग र मन्दिर वास्तुकला',
+      desc:'न्याय, वैशेषिक, सांख्य, योग, मीमांसा र वेदान्त — छवटा दार्शनिक पद्धतिको विकास भयो। चरक, सुश्रुत, आर्यभट्ट र कालिदासले चिकित्सा, खगोलशास्त्र, गणित र साहित्यमा विश्वलाई अद्वितीय योगदान दिए।',
+      scriptures:'योगसूत्र, ब्रह्मसूत्र, अर्थशास्त्र, चरक संहिता',
+      figures:'पतञ्जलि, कपिल, गौतम, आर्यभट्ट, कालिदास',
+      quote:'योगश्चित्तवृत्तिनिरोधः।',
+      quoteSrc:'महर्षि पतञ्जलि (योगसूत्र १.२)'
+    },
+    {
+      id:'t7',
+      cat:'bhakti',
+      stage:'पुनर्जागरण र भक्ति',
+      era:'मध्यकाल (ई. ७८८ – १७००)',
+      title:'आदि शंकराचार्य, भक्ति आन्दोलन र महाकवि विद्यापति',
+      desc:'आदि शंकराचार्यले चार मठको स्थापना गरी अद्वैत वेदान्तलाई पुनः जागृत गरे। पछि रामानुज, कबीर, तुलसीदास, मीराबाई, चैतन्य महाप्रभु र मिथिलाका महाकवि विद्यापतिले लोकभाषामा भक्ति र प्रेमको गंगा बगाए।',
+      scriptures:'विवेकचूडामणि, रामचरितमानस, विद्यापति पदावली',
+      figures:'आदि शंकराचार्य, तुलसीदास, कबीर, मीराबाई, विद्यापति',
+      quote:'ब्रह्म सत्यं जगन्मिथ्या जीवो ब्रह्मैव नापरः।',
+      quoteSrc:'आदि शंकराचार्य'
+    },
+    {
+      id:'t8',
+      cat:'modern',
+      stage:'आधुनिक विश्व',
+      era:'आधुनिक काल (ई. १८०० – वर्तमान)',
+      title:'विवेकानन्द र विश्वव्यापी सनातन चेतना',
+      desc:'१८९३ को शिकागो विश्व धर्म संसदमा स्वामी विवेकानन्दले सनातन धर्मको सहिष्णुता र विश्वबन्धुत्वको सन्देश विश्वसामु राख्नुभयो। आज योग, ध्यान, आयुर्वेद र वेदान्त सारा विश्वभर दैनिक जीवनको हिस्सा बनेका छन्।',
+      scriptures:'कर्मयोग, राजयोग, सावित्री, आधुनिक गीता भाष्य',
+      figures:'स्वामी विवेकानन्द, रामकृष्ण परमहंस, श्री अरविन्द, रमण महर्षि',
+      quote:'उठ्नुहोस्, जाग्नुहोस् र लक्ष्य प्राप्त नभएसम्म नरोक्नुहोस्।',
+      quoteSrc:'स्वामी विवेकानन्द'
+    },
+    {
+      id:'t9',
+      cat:'future',
+      stage:'अन्त्य र पुनः सृष्टि (Ending & Renewal)',
+      era:'कलि युगको अन्त्य → महाप्रलय → नयाँ सत्य युग',
+      title:'कल्कि अवतार, प्रलय र अनन्त पुनः सृष्टि',
+      desc:'सनातन धर्ममा "अन्त्य" पूर्ण विनाश होइन, रूपान्तरण हो। कलि युगको चरममा अधर्मको अन्त्य र धर्मको पुनः स्थापनाका लागि भगवान कल्कि अवतारको वर्णन छ। त्यसपछि प्रलय र पुनः सत्य युगको नयाँ चक्र सुरु हुन्छ — यसैले यो धर्म "सनातन" (शाश्वत) हो।',
+      scriptures:'कल्कि पुराण, भागवत पुराण (द्वादश स्कन्ध)',
+      figures:'भगवान कल्कि, पुनः सृष्टि चक्र (ब्रह्मा)',
+      quote:'यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥',
+      quoteSrc:'श्रीमद्भगवद्गीता (४.७)'
+    }
+  ];
+
+  const yugaCycle = [
+    {name:'सत्य युग (कृत)', years:'१७,२८,००० वर्ष', virtue:'धर्म ४/४ (पूर्ण सत्य)', status:'completed', desc:'ध्यान, सत्य र पूर्ण आध्यात्मिक शुद्धताको युग।'},
+    {name:'त्रेता युग', years:'१२,९६,००० वर्ष', virtue:'धर्म ३/४ (यज्ञ र मर्यादा)', status:'completed', desc:'रामायण, जनकपुत्री सीता र मर्यादाको युग।'},
+    {name:'द्वापर युग', years:'८,६४,००० वर्ष', virtue:'धर्म २/४ (पूजा र भक्ति)', status:'completed', desc:'महाभारत, वेदव्यास र श्रीकृष्णको गीता उपदेश।'},
+    {name:'कलि युग (वर्तमान)', years:'४,३२,००० वर्ष', virtue:'धर्म १/४ (नाम-स्मरण)', status:'current', desc:'वर्तमान काल (~५,१२६+ वर्ष व्यतीत)। अन्त्यपछि पुनः सत्य युग!'}
+  ];
+
+  const sanatanAutoFacts = [
+    'वेदान्त अनुसार ब्रह्माण्डको आयु ४.३२ अर्ब मानव वर्ष बराबरको एक "कल्प" (ब्रह्माको एक दिन) मानिन्छ।',
+    'मिथिलाको जनकपुरधाम प्राचीनकालदेखि नै विदेह परम्परा र याज्ञवल्क्य-गार्गी शास्त्रार्थको प्रमुख केन्द्र हो।',
+    'श्रीमद्भगवद्गीतामा जम्मा १८ अध्याय र ७०० श्लोक छन्, जसले कर्म, भक्ति र ज्ञानको सन्तुलन सिकाउँछ।',
+    'ऋग्वेद संसारकै सबैभन्दा प्राचीन उपलब्ध साहित्यिक ग्रन्थ मानिन्छ, जसमा १० मण्डल र १०,५५२ मन्त्र छन्।',
+    'कलि युगमा अन्य युगको तुलनामा केवल हरिनाम स्मरण र सत्य आचरणले नै मोक्ष प्राप्त हुने बताइन्छ।',
+    'वसुधैव कुटुम्बकम् (सारा संसार एउटै परिवार) को सिद्धान्त महाउपनिषदबाट लिइएको हो।'
+  ];
+
+  const seedArticles = [
+    {id:'a1', title:'चहथ: सूर्यको अहन', category:'पर्व', readTime:4, date:'2026-02-10', excerpt:'चहथको सूर्य पूजा, खाजरा र सामुदायिक संकल्प बारे संक्षिप्त कथा।', body:'चहथ मिथिला र तराईको विशिष्ट पर्व हो। यसमा सूर्यको कृपा, प्रकृतिको सम्मान र पारिवारिक एकताको जोड छ।', poll:{yes:18,no:4,depends:9}},
+    {id:'a2', title:'जितिया: मतीवरीको धार्मिक पर्व', category:'पर्व', readTime:5, date:'2026-02-18', excerpt:'जितियाको परम्परा, स्थानीय स्मरण र सामुदायिक भूमिका।', body:'जितिया मैथिली संस्कृतिमा विशेष महत्व राख्ने पर्व हो। यसले स्थानीय कथा, भाषा र परिचयलाई जोगाउँछ।', poll:{yes:22,no:3,depends:11}},
+    {id:'a3', title:'मिथिलाको इतिहास: जनकदेखि आधुनिक युगसम्म', category:'इतिहास', readTime:7, date:'2026-03-01', excerpt:'मिथिला भूगोल, भाषा र कलाको छोटो इतिहास।', body:'मिथिला क्षेत्रको संस्कृति नदी, खेती, लोकगीत र चित्रकलासँग जोडिएको छ। मधुबनी र मिथिला चित्रको ज्ञान विश्वभर चिनिन्छ।', poll:{yes:14,no:6,depends:8}},
+    {id:'a4', title:'मधेशको संस्कृति: सामा-चकेवा', category:'संस्कृति', readTime:6, date:'2026-03-12', excerpt:'सामा-चकेवा, साथीको सम्झौता र लोकपरम्परा।', body:'सामा-चकेवा मधेशको परम्परागत पर्व हो जसमा दाजुभाइ-दिदीबहिनीको स्नेह, कृतज्ञता र सामुदायिक बन्धन देखाइन्छ।', poll:{yes:16,no:5,depends:7}},
+    {id:'a5', title:'विवाह पंचमी: राम-सीताको जोड', category:'पर्व', readTime:5, date:'2026-03-20', excerpt:'विवाह पंचमीको कथा, पूजा र सामुदायिक अनुहार।', body:'विवाह पंचमी भगवान राम र माता सीताको शुभ विवाहलाई सम्मान गर्ने पर्व हो। यसलाई धर्म, माया र परम्पराको प्रतीक मानिन्छ।', poll:{yes:11,no:7,depends:6}}
+  ];
+
+  const seedQuizzes = [
+    {id:'q1', title:'चहथ र जितिया', icon:'🌅', questions:[
+      ['चहथमा मुख्यतया कुन देवताको पूजा गरिन्छ?','सूर्य','गणेश','कृष्ण','शिव',0,'चहथमा सूर्यको पूजा मूल हो।'],
+      ['चहथ कहाँ परम्परागत रूपमा मनाइन्छ?','मिथिला र तराई','पहाडी क्षेत्र','युरोप','अफ्रिका',0,'चहथ मिथिला र तराईका सम्बन्धमा पर्छ।'],
+      ['चहथ सामान्यतया कति दिनको पर्व?','चार-पाँच','दुई','सात','एक',0,'चहथ चार देखि पाँच दिनसम्म चल्ने परम्परा छ।'],
+      ['चहथमा सामान्यतया कुन प्रसाद बनाइन्छ?','ठेकुवा र खजुरिया','पास्ता','बर्गर','मासु',0,'ठेकुवा, खजुरिया र भुसुवा प्रमुख प्रसाद हुन्।'],
+      ['जितिया पर्व विशेष गरी कसले मनाउँछन्?','आमाहरूले सन्तानको कल्याणार्थ','व्यापारीहरूले','बालकहरूले मात्र','पर्यटकले',0,'जितिया आमाको त्याग र सन्तानको दीर्घायुको पर्व हो।'],
+      ['जितियामा कुन फल प्रयोग गरिन्छ?','केला र स्थानीय फल','अङ्गुर मात्र','आलु','मासु',0,'जितियामा स्थानीय फलफूलको प्रयोग देखिन्छ।'],
+      ['चहथमा पहिलो अर्घ्य कति बेला दिइन्छ?','अस्ताउँदो सूर्यलाई','राति १२ बजे','दिउँसो १ बजे','बिहान ४ बजे',0,'षष्ठी साँझ अस्ताउँदो सूर्यलाई अर्घ्य दिइन्छ।'],
+      ['छठको अन्तिम दिन के गरिन्छ?','उदाउँदो सूर्यलाई अर्घ्य','दिवाली','होली','नागपञ्चमी',0,'सप्तमी बिहान उदाउँदो सूर्यलाई अर्घ्य दिएर पारण गरिन्छ।']
+    ]},
+    {id:'q2', title:'सनातन धर्म र मिथिला', icon:'ॐ', questions:[
+      ['"कर्मण्येवाधिकारस्ते मा फलेषु कदाचन" कुन ग्रन्थको श्लोक हो?','श्रीमद्भगवद्गीता','अर्थशास्त्र','मनुस्मृति','रामायण',0,'यो श्रीमद्भगवद्गीता अध्याय २ श्लोक ४७ को प्रसिद्ध श्लोक हो।'],
+      ['"सत्यमेव जयते" कुन उपनिषदबाट लिइएको हो?','मुण्डक उपनिषद','कठोपनिषद','ईशोपनिषद','केनोपनिषद',0,'सत्यमेव जयते मुण्डक उपनिषदको मन्त्र हो।'],
+      ['राजा जनकको दरबारमा कुन विदुषीले याज्ञवल्क्यसँग शास्त्रार्थ गरिन्?','गार्गी','शकुन्तला','दमयन्ती','सत्यवती',0,'विदुषी गार्गी र महर्षि याज्ञवल्क्यको शास्त्रार्थ बृहदारण्यक उपनिषदमा प्रसिद्ध छ।'],
+      ['चतुर्युग चक्रमा वर्तमान युग कुन हो?','कलि युग','सत्य युग','त्रेता युग','द्वापर युग',0,'हामी अहिले कलि युगमा छौं।'],
+      ['"वसुधैव कुटुम्बकम्" को अर्थ के हो?','सारा संसार एउटै परिवार हो','सत्यको जीत हुन्छ','योग नै जीवन हो','मातृभूमि महान छ',0,'महाउपनिषदको यो श्लोकले विश्वबन्धुत्व सिकाउँछ।'],
+      ['मिथिलाका महाकवि को हुन्?','विद्यापति','कालिदास','तुलसीदास','भानुभक्त',0,'विद्यापति मैथिली साहित्य र भक्ति परम्पराका महाकवि हुन्।']
+    ]},
+    {id:'q3', title:'मधेश संस्कृति', icon:'🌾', questions:[
+      ['सामा-चकेवा कहिले मनाइन्छ?','शरद ऋतु','बसन्त','वर्षा','ग्रीष्म',0,'सामा-चकेवा शरद ऋतु (कार्तिक शुक्ल) सँग जोडिएको पर्व हो।'],
+      ['सामा-चकेवामा मुख्य भावना के हो?','दाजुभाइ-दिदीबहिनी र सामुदायिक स्नेह','व्यापार','यात्रा','राजनीति',0,'यो पर्व स्नेह र सामुदायिक बन्धनलाई जोड्छ।'],
+      ['मधेशको मुख्य अन्नबाली के हो?','धान र गहुँ/मकै','कपास मात्र','चिया मात्र','कफी',0,'धान, गहुँ र मकै स्थानीय खाना र परम्परासँग जोडिएका छन्।'],
+      ['मधुबनी / मिथिला चित्रकलामा के प्रमुख हुन्छ?','ज्यामितीय ढाँचा र प्रकृति','केवल अँध्यारो रङ','धातु मात्र','कपडा कटिङ',0,'मिथिला कलामा फूल, माछा, मयूर र ज्यामितीय ढाँचा प्रचुर छ।']
+    ]}
+  ].map(q=>({...q, questions:q.questions.map(x=>({q:x[0], o:[x[1],x[2],x[3],x[4]], a:x[5], e:x[6]}))}));
+
+  const seedQuotes = realQuotes.map(q=>({
+    id: q.id,
+    text: q.text,
+    author: q.author,
+    meaning: q.meaning,
+    template: 'classic',
+    bg: q.bg
+  }));
+
+  const wordSeeds = [
+    ['अकाश','आकाश','आकाशमा ताराहरू टल्किइरहेका छन्।'],
+    ['अन्न','भोजन','अन्नले जीवनलाई शक्ति दिन्छ।'],
+    ['आयुष','जीवन / दीर्घायु','आयुषले स्वस्थ जीवन दिन्छ।'],
+    ['कथा','कथा','कथाले मनलाई जोड्छ।'],
+    ['माटो','मृदा','माटोले खेत र संस्कृतिलाई सहयोग गर्छ।'],
+    ['प्रकाश','रोशनी','प्रकाशले अन्धकारलाई हटाउँछ।'],
+    ['स्मरण','स्मृति','स्मरणले ज्ञान र संस्कृति बढाउँछ।'],
+    ['सामाजिक','सामुदायिक','सामाजिक बन्धनले सुरक्षा दिन्छ।'],
+    ['सहकार्य','सहयोग','सहकार्यले काम सजिलो बनाउँछ।'],
+    ['परम्परा','परम्परा','परम्पराले पहिचान दिन्छ।'],
+    ['लोक','जनता','लोकले समुदाय बनाउँछ।'],
+    ['गीत','गीत','गीतले भाव सुनाउँछ।'],
+    ['नाच','नृत्य','नाचले आनन्द देखाउँछ।'],
+    ['चित्र','चित्र','मिथिला चित्रले कथा सुनाउँछ।'],
+    ['धर्म','कर्तव्य र सत्य','धर्मो रक्षति रक्षितः।'],
+    ['सेवा','सेवा','सेवाले समाजलाई सुन्दर बनाउँछ।'],
+    ['विश्वास','विश्वास','विश्वासले सम्बन्ध मजबुत गर्छ।'],
+    ['कृपा','कृपा','ईश्वरको कृपाले जीवन सार्थक हुन्छ।'],
+    ['ज्ञान','ज्ञान','ज्ञानले सही मार्ग खोल्छ।'],
+    ['सत्य','सत्य','सत्यमेव जयते।']
+  ];
+  const seedWords = wordSeeds.map((w,i)=>({id:i+1, word:w[0], meaning:w[1], example:w[2]}));
+
+  const seedStories = [
+    {id:1, name:'सुनीता', village:'जितापुर', story:'गाउँकी हजुरआमाले सामा-चकेवा र सीता माताको कथा सुनाउँदै हुनुहुन्थ्यो।', photo:'', approved:true},
+    {id:2, name:'रामेश', village:'सुनसरी', story:'चहथको दिन गाउँको पोखरी सूर्यको सुनौलो रङमा टल्किएको थियो।', photo:'', approved:true},
+    {id:3, name:'मीरा', village:'जनकपुर', story:'मिथिला चित्रको शिक्षाले सारा परिवारलाई परम्परासँग जोडेको थियो।', photo:'', approved:false}
+  ];
+  const seedQuestions = [
+    {id:1, name:'राम', question:'चहथको मुख्य अर्थ के हो?', answer:'चहथ सूर्यको पूजा, शुद्धता र प्रकृतिको कृपासँग जोडिएको पर्व हो।', answered:true},
+    {id:2, name:'सीता', question:'सनातन धर्मलाई "सनातन" किन भनिन्छ?', answer:'किनभने यसको न कुनै निश्चित सुरुवात छ न अन्त्य — यो शाश्वत, प्राकृतिक र चक्रीय सत्यमा आधारित छ।', answered:true}
+  ];
+
+  const mythItems = [
+    {type:'Myth', text:'चहथ केवल खाना खाने पर्व हो।'},
+    {type:'Fact', text:'चहथमा सूर्यको पूजा, प्रकृतिको सम्मान र सामुदायिक संकल्प महत्त्वपूर्ण भूमिका राख्छ।'},
+    {type:'Myth', text:'सनातन धर्ममा प्रलय भनेको सधैंको लागि पूर्ण विनाश हो।'},
+    {type:'Fact', text:'सनातन दर्शनमा समय चक्रीय छ; प्रलय पछि पुनः नयाँ सत्य युग र सृष्टिको सुरुवात हुन्छ।'},
+    {type:'Myth', text:'मधुबनी / मिथिला चित्र केवल रङको खेल हो।'},
+    {type:'Fact', text:'मिथिला चित्रमा ज्यामितीय ढाँचा, फूल, पञ्चतत्व र आध्यात्मिक कथाहरूको अभिव्यक्ति हुन्छ।'},
+    {type:'Myth', text:'सामा-चकेवा केवल साथीको रमाइलो हो।'},
+    {type:'Fact', text:'सामा-चकेवा स्नेह, कृतज्ञता र सामुदायिक बन्धनको प्रतीक हो।'},
+    {type:'Myth', text:'मैथिली भाषा केवल स्थानीय बोलचाल हो।'},
+    {type:'Fact', text:'मैथिली विद्यापति जस्ता महाकविहरूको समृद्ध साहित्य र प्राचीन संस्कृति भएको भाषा हो।'}
+  ];
+
+  const festivals = [
+    {id:'chhath', name:'चहथ (छठ)', month:11, day:15, story:'सूर्यको कृपा र प्रकृतिको सम्मानलाई समर्पित महापर्व।', rituals:'अस्ताउँदो र उदाउँदो सूर्यलाई अर्घ्य, ठेकुवा र सामुदायिक भोज।'},
+    {id:'jitiya', name:'जितिया', month:10, day:4, story:'आमाद्वारा सन्तानको दीर्घायुको लागि गरिने कठोर व्रत।', rituals:'निर्जला व्रत, लोकगीत र गाउँको सामुदायिक भेला।'},
+    {id:'vivah', name:'विवाह पंचमी', month:12, day:14, story:'मर्यादा पुरुषोत्तम श्रीराम र जनकपुत्री माता सीताको शुभ विवाह।', rituals:'जनकपुरमा विशेष उत्सव, कथा वाचन र झाँकी।'},
+    {id:'sama', name:'सामा-चकेवा', month:11, day:20, story:'दाजुभाइ-दिदीबहिनीको स्नेह र सामुदायिक बन्धन।', rituals:'माटोका मूर्ति, लोकगीत र विसर्जन।'}
+  ];
+
+  // Merge stored quotes with realQuotes so users see genuine quotes immediately
+  const storedQuotes = LS.get('mithila_quotes', null);
+  const initialQuotes = (storedQuotes && storedQuotes.some(q=>q.author)) ? storedQuotes : seedQuotes;
+
+  const state = {
+    lang: LS.get('mithila_lang','ne'),
+    dark: LS.get('mithila_dark', false),
+    articles: LS.get('mithila_articles', seedArticles),
+    quizzes: LS.get('mithila_quizzes', seedQuizzes),
+    quotes: initialQuotes,
+    words: LS.get('mithila_words', seedWords),
+    stories: LS.get('mithila_stories', seedStories),
+    questions: LS.get('mithila_questions', seedQuestions),
+    quiz: null,
+    quoteSize: '1:1',
+    mythIndex: 0,
+    adminOk: false,
+    // Sanatan Auto-Update state
+    sanatanIndex: 0,
+    sanatanFilter: 'all',
+    sanatanQuoteIdx: 0,
+    autoEnabled: true,
+    autoIntervalSec: 8,
+    autoElapsed: 0,
+    autoFeed: []
+  };
+  document.body.classList.toggle('dark', state.dark);
+
+  const I18N = {
+    ne: {
+      'nav.home':'गृह','nav.sanatan':'सनातन इतिहास','nav.articles':'विचार र जागरण','nav.quiz':'क्विज','nav.stories':'हाम्रो माटो, हाम्रो कथा','nav.cards':'स्टाटस र विचार कार्ड','nav.words':'शब्द','nav.festivals':'पर्व','nav.myth':'मिथ्या vs तथ्य','nav.ask':'Ask a Buzurg','nav.admin':'Admin'
+    },
+    mai: {
+      'nav.home':'गृह','nav.sanatan':'सनातन इतिहास','nav.articles':'विचार','nav.quiz':'क्विज','nav.stories':'कथा','nav.cards':'विचार कार्ड','nav.words':'शब्द','nav.festivals':'पर्व','nav.myth':'मिथ्या vs तथ्य','nav.ask':'Ask a Buzurg','nav.admin':'Admin'
+    },
+    en: {
+      'nav.home':'Home','nav.sanatan':'Sanatan History','nav.articles':'Articles','nav.quiz':'Quiz','nav.stories':'Stories','nav.cards':'Quote Cards','nav.words':'Words','nav.festivals':'Festivals','nav.myth':'Myth vs Fact','nav.ask':'Ask a Buzurg','nav.admin':'Admin'
+    }
+  };
+
+  function renderAll(){
+    dailyQuote();
+    renderHomeArticles();
+    renderHomeRealQuotes();
+    renderHomeQuizzes();
+    renderHomeFestivals();
+    renderArticles();
+    renderQuizList();
+    renderQuoteGallery();
+    renderQuotePreview();
+    renderWordToday();
+    renderMyth();
+    renderStories();
+    renderQA();
+    renderSanatanTimeline();
+    renderSanatanFeatured();
+    renderYugaGrid();
+    renderSanatanRealQuotes();
+    renderLiveQuoteBox();
+  }
+
+  function applyLang(){
+    document.documentElement.lang = state.lang;
+    $$('[data-i18n]').forEach(el=>{
+      const k = el.getAttribute('data-i18n');
+      if(I18N[state.lang] && I18N[state.lang][k]) el.textContent = I18N[state.lang][k];
+    });
+    $('#langSelect').value = state.lang;
+    renderAll();
+  }
+  function setLang(l){ state.lang = l; LS.set('mithila_lang', l); applyLang(); toast('Language updated'); }
+
+  function showPage(page){
+    $$('.page').forEach(p=>p.classList.toggle('active', p.id === 'page-'+page));
+    $$('.main-nav button').forEach(b=>b.classList.toggle('active', b.dataset.nav === page));
+    if(page === 'admin' && !state.adminOk){
+      const pass = prompt('Admin password:');
+      if(pass === 'admin123'){ state.adminOk = true; LS.set('mithila_admin', true); renderAdmin(); }
+      else { toast('Invalid admin password'); return; }
+    }
+    if(page === 'admin') renderAdmin();
+    if(page === 'quiz'){
+      $('#quizList').hidden = false;
+      $('#quizRunner').hidden = true;
+      $('#quizResult').hidden = true;
+    }
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+  window.showPage = showPage;
+
+  function updateStreak(){
+    const today = new Date().toDateString();
+    const s = LS.get('mithila_streak', {date:'', count:0});
+    if(s.date !== today){
+      const yesterday = new Date(Date.now()-86400000).toDateString();
+      s.count = (s.date === yesterday) ? (s.count||0)+1 : 1;
+      s.date = today;
+      LS.set('mithila_streak', s);
+    }
+    $('#streakCount').textContent = s.count || 1;
+  }
+
+  function dailyQuote(){
+    const q = realQuotes[state.sanatanQuoteIdx % realQuotes.length];
+    $('#dailyQuote').textContent = '“' + q.text + '”';
+    $('#dailyQuoteMeta').textContent = '— ' + q.author;
+  }
+
+  function renderDebatePoll(){
+    const key = 'home_debate_poll';
+    const p = LS.get(key, {voted:false, choice:'', counts:{a:24,b:19,c:14}});
+    const total = p.counts.a + p.counts.b + p.counts.c || 1;
+    $('#debatePoll').innerHTML = p.voted
+      ? `<p class="tiny">तपाईंको मत: <strong>${p.choice}</strong></p>
+         <div class="tiny">परिवार र बुजुर्ग <div class="bar-wrap"><div style="width:${(p.counts.a/total*100).toFixed(1)}%"></div></div></div>
+         <div class="tiny">युवा र डिजिटल मिडिया <div class="bar-wrap"><div style="width:${(p.counts.b/total*100).toFixed(1)}%"></div></div></div>
+         <div class="tiny">विद्यालय र समाज <div class="bar-wrap"><div style="width:${(p.counts.c/total*100).toFixed(1)}%"></div></div></div>`
+      : `<button class="ghost small" data-debate="a">परिवार र बुजुर्ग</button>
+         <button class="ghost small" data-debate="b">युवा र डिजिटल मिडिया</button>
+         <button class="ghost small" data-debate="c">विद्यालय र समाज</button>`;
+    $$('#debatePoll [data-debate]').forEach(b=>b.onclick=()=>{
+      const labels = {a:'परिवार र बुजुर्ग', b:'युवा र डिजिटल मिडिया', c:'विद्यालय र समाज'};
+      p.voted = true; p.choice = labels[b.dataset.debate];
+      p.counts[b.dataset.debate]++;
+      LS.set(key, p);
+      renderDebatePoll();
+      toast('Vote counted!');
+    });
+  }
+
+  function renderHomeArticles(){
+    const arr = state.articles.slice(0,3);
+    $('#homeArticles').innerHTML = arr.map(a=>`
+      <article class="card article-card">
+        <div class="thumb">${a.title.slice(0,2)}</div>
+        <span class="pill">${a.category}</span>
+        <h3>${a.title}</h3>
+        <p class="muted small">${a.excerpt}</p>
+        <div class="row spread small"><span>${a.readTime} min</span><button class="ghost small" data-article="${a.id}">पढ्नुहोस्</button></div>
+      </article>`).join('');
+    $$('[data-article]').forEach(b=>b.onclick=()=>openArticle(b.dataset.article));
+  }
+
+  function renderHomeRealQuotes(){
+    $('#homeRealQuotes').innerHTML = realQuotes.slice(0,3).map(q=>`
+      <div class="quote-real-card">
+        <p class="quote-sanskrit">“${q.text}”</p>
+        <p class="tiny muted" style="margin:0 0 10px">${q.meaning}</p>
+        <div class="row spread">
+          <span class="quote-author">— ${q.author}</span>
+          <button class="ghost small" data-copy-quote="${q.id}">Copy</button>
+        </div>
+      </div>`).join('');
+    $$('[data-copy-quote]').forEach(b=>b.onclick=()=>{
+      const q = realQuotes.find(x=>x.id === b.dataset.copyQuote);
+      if(q) copyText(`“${q.text}” — ${q.author}`);
+    });
+  }
+
+  function renderHomeQuizzes(){
+    $('#homeQuizzes').innerHTML = state.quizzes.slice(0,3).map(q=>`
+      <div class="card quiz-card">
+        <div class="big">${q.icon}</div>
+        <h3>${q.title}</h3>
+        <p class="muted small">${q.questions.length} प्रश्न · Heritage Score</p>
+        <button class="gold small" data-start-quiz="${q.id}">सुरु गर्नुहोस्</button>
+      </div>`).join('');
+    $$('[data-start-quiz]').forEach(b=>b.onclick=()=>{ showPage('quiz'); startQuiz(b.dataset.startQuiz); });
+  }
+
+  function renderHomeFestivals(){
+    $('#homeFestivals').innerHTML = festivals.slice(0,4).map(f=>festivalCard(f)).join('');
+    $('#festivalGrid').innerHTML = festivals.map(f=>`
+      <div class="card frame">
+        <h4>${f.name}</h4>
+        <p class="small muted">${f.story}</p>
+        <p class="tiny"><strong>विधि:</strong> ${f.rituals}</p>
+        <div class="pill" data-countdown="${f.id}">—</div>
+      </div>`).join('');
+    updateCountdowns();
+  }
+
+  function festivalCard(f){
+    return `<div class="card"><h4>${f.name}</h4><p class="small muted">${f.story.slice(0,120)}…</p><div class="pill" data-countdown="${f.id}">—</div></div>`;
+  }
+
+  function nextDate(f){
+    const now = new Date();
+    let d = new Date(now.getFullYear(), f.month-1, f.day);
+    if(d < now) d = new Date(now.getFullYear()+1, f.month-1, f.day);
+    return d;
+  }
+  function updateCountdowns(){
+    $$('[data-countdown]').forEach(el=>{
+      const f = festivals.find(x=>x.id === el.dataset.countdown);
+      if(!f) return;
+      const diff = nextDate(f) - new Date();
+      const d = Math.floor(diff/86400000);
+      const h = Math.floor(diff/3600000)%24;
+      const m = Math.floor(diff/60000)%60;
+      const s = Math.floor(diff/1000)%60;
+      el.textContent = `${d}d ${h}h ${m}m ${s}s`;
+    });
+  }
+  setInterval(updateCountdowns, 1000);
+
+  // SANATAN DHARMA AUTO-UPDATING ENGINE
+  function pushAutoLog(msg){
+    const timeStr = new Date().toLocaleTimeString();
+    state.autoFeed.unshift({time: timeStr, msg});
+    if(state.autoFeed.length > 15) state.autoFeed.pop();
+    const logEl = $('#autoUpdateLog');
+    if(logEl){
+      logEl.innerHTML = state.autoFeed.map(item=>`
+        <div class="auto-log-item">
+          <div class="tiny muted" style="font-weight:800">${item.time}</div>
+          <div>${item.msg}</div>
+        </div>`).join('');
+    }
+    const pill = $('#feedCountPill');
+    if(pill) pill.textContent = state.autoFeed.length + ' अपडेट';
+  }
+
+  function renderYugaGrid(){
+    $('#yugaGrid').innerHTML = yugaCycle.map(y=>`
+      <div class="yuga-box ${y.status === 'current' ? 'current' : ''}">
+        <div class="tag">${y.status === 'current' ? '● हालको युग (Current)' : '✓ सम्पन्न चक्र'}</div>
+        <h4 style="margin:4px 0">${y.name}</h4>
+        <div class="tiny"><strong>अवधि:</strong> ${y.years}</div>
+        <div class="tiny"><strong>अवस्था:</strong> ${y.virtue}</div>
+        <p class="tiny muted" style="margin:6px 0 0">${y.desc}</p>
+      </div>`).join('');
+  }
+
+  function renderSanatanFeatured(){
+    const item = sanatanTimelineData[state.sanatanIndex % sanatanTimelineData.length];
+    $('#featuredEra').textContent = item.era;
+    $('#featuredStage').textContent = item.stage;
+    $('#featuredTitle').textContent = item.title;
+    $('#featuredDesc').textContent = item.desc;
+    $('#featuredScriptures').textContent = item.scriptures;
+    $('#featuredFigures').textContent = item.figures;
+    $('#featuredQuote').textContent = '“' + item.quote + '”';
+    $('#featuredQuoteSrc').textContent = '— ' + item.quoteSrc;
+
+    // Sync Home spotlight banner
+    $('#homeEpochTitle').textContent = item.title;
+    $('#homeEpochDesc').textContent = item.desc;
+    $('#homeEpochEra').textContent = item.era;
+    const tStr = new Date().toLocaleTimeString();
+    $('#sanatanLastUpdated').textContent = 'पछिल्लो अटो-अपडेट: ' + tStr;
+    $('#homeSanatanTime').textContent = 'अपडेट: ' + tStr;
+
+    // Highlight active timeline node
+    $$('.tl-item').forEach(el=>{
+      el.classList.toggle('active', el.dataset.tlId === item.id);
+    });
+  }
+
+  function renderSanatanTimeline(){
+    const filtered = state.sanatanFilter === 'all'
+      ? sanatanTimelineData
+      : sanatanTimelineData.filter(x=>x.cat === state.sanatanFilter);
+    $('#sanatanTimeline').innerHTML = filtered.map((item, idx)=>{
+      const globalIdx = sanatanTimelineData.findIndex(x=>x.id === item.id);
+      return `
+      <div class="tl-item ${globalIdx === state.sanatanIndex ? 'active' : ''}" data-tl-id="${item.id}" data-tl-idx="${globalIdx}">
+        <div class="row spread">
+          <span class="tl-era">${item.era}</span>
+          <span class="pill" style="padding:3px 9px;font-size:.72rem">${item.stage}</span>
+        </div>
+        <h3 style="margin:6px 0">${item.title}</h3>
+        <p class="small muted" style="margin:0 0 8px">${item.desc}</p>
+        <div class="tiny"><strong>ग्रन्थ:</strong> ${item.scriptures} · <strong>पात्र:</strong> ${item.figures}</div>
+      </div>`;
+    }).join('');
+    $$('.tl-item').forEach(el=>el.onclick=()=>{
+      state.sanatanIndex = Number(el.dataset.tlIdx);
+      state.autoElapsed = 0;
+      renderSanatanFeatured();
+      pushAutoLog(`चयन गरियो: ${sanatanTimelineData[state.sanatanIndex].title}`);
+    });
+  }
+
+  function renderLiveQuoteBox(){
+    const q = realQuotes[state.sanatanQuoteIdx % realQuotes.length];
+    $('#sanatanQuoteBox').innerHTML = `
+      <p class="quote-sanskrit">“${q.text}”</p>
+      <p class="small muted" style="margin:6px 0">${q.meaning}</p>
+      <div class="row spread" style="margin-top:8px">
+        <span class="quote-author">— ${q.author}</span>
+        <button class="ghost small" id="copyLiveQuote">Copy</button>
+      </div>`;
+    $('#copyLiveQuote').onclick = ()=>copyText(`“${q.text}” — ${q.author}`);
+  }
+
+  function renderSanatanRealQuotes(){
+    $('#sanatanRealQuotesGrid').innerHTML = realQuotes.map(q=>`
+      <div class="quote-real-card">
+        <p class="quote-sanskrit">“${q.text}”</p>
+        <p class="small muted" style="margin:0 0 10px">${q.meaning}</p>
+        <div class="row spread">
+          <span class="quote-author">— ${q.author}</span>
+          <button class="ghost small" data-use-card="${q.id}">कार्डमा हाल्नुहोस्</button>
+        </div>
+      </div>`).join('');
+    $$('[data-use-card]').forEach(b=>b.onclick=()=>{
+      const q = realQuotes.find(x=>x.id === b.dataset.useCard);
+      if(!q) return;
+      $('#quoteTextInput').value = `“${q.text}”\n— ${q.author}`;
+      $('#quoteBg').value = q.bg;
+      renderQuotePreview();
+      showPage('cards');
+      toast('Quote loaded into Card Maker');
+    });
+  }
+
+  function triggerAutoAdvance(manual=false){
+    state.sanatanIndex = (state.sanatanIndex + 1) % sanatanTimelineData.length;
+    state.sanatanQuoteIdx = (state.sanatanQuoteIdx + 1) % realQuotes.length;
+    state.autoElapsed = 0;
+    renderSanatanFeatured();
+    renderLiveQuoteBox();
+    dailyQuote();
+    const fact = sanatanAutoFacts[Math.floor(Math.random()*sanatanAutoFacts.length)];
+    pushAutoLog((manual ? '↻ Manual Update: ' : '● Auto: ') + sanatanTimelineData[state.sanatanIndex].title + ' — ' + fact);
+  }
+
+  function startAutoUpdater(){
+    setInterval(()=>{
+      const now = new Date();
+      const clock = $('#liveClock');
+      if(clock) clock.textContent = 'Live: ' + now.toLocaleDateString() + ' ' + now.toLocaleTimeString();
+
+      if(!state.autoEnabled) return;
+      state.autoElapsed += 0.25;
+      const pct = Math.min(100, (state.autoElapsed / state.autoIntervalSec) * 100);
+      const p1 = $('#sanatanAutoProgress');
+      const p2 = $('#homeAutoProgress');
+      if(p1) p1.style.width = pct + '%';
+      if(p2) p2.style.width = pct + '%';
+
+      const rem = Math.max(0, Math.ceil(state.autoIntervalSec - state.autoElapsed));
+      const cd = $('#sanatanCountdown');
+      if(cd) cd.textContent = rem;
+
+      if(state.autoElapsed >= state.autoIntervalSec){
+        triggerAutoAdvance(false);
+      }
+    }, 250);
+  }
+
+  // ARTICLES
+  function renderArticles(){
+    $('#articleList').innerHTML = state.articles.map(a=>`
+      <article class="card article-card">
+        <div class="thumb">${a.title.slice(0,2)}</div>
+        <span class="pill">${a.category}</span>
+        <h3>${a.title}</h3>
+        <p class="muted small">${a.excerpt}</p>
+        <div class="row spread small"><span>${a.readTime} min · ${a.date}</span><button class="ghost small" data-article="${a.id}">पढ्नुहोस्</button></div>
+      </article>`).join('');
+    $$('[data-article]').forEach(b=>b.onclick=()=>openArticle(b.dataset.article));
+  }
+
+  function articleUrl(id){ return location.origin + location.pathname + '?article=' + encodeURIComponent(id); }
+
+  function openArticle(id){
+    const a = state.articles.find(x=>x.id === id);
+    if(!a) return;
+    showPage('article');
+    $('#articleDetailFull').innerHTML = `
+      <article class="card frame">
+        <span class="pill">${a.category}</span>
+        <h1 style="font-family:var(--serif)">${a.title}</h1>
+        <p class="muted small">${a.date} · ${a.readTime} min read</p>
+        <p>${a.body}</p>
+        <div class="row">
+          <button class="ghost small" onclick="share('facebook', ${JSON.stringify(a.title)}, ${JSON.stringify(articleUrl(a.id))})">Facebook</button>
+          <button class="ghost small" onclick="share('whatsapp', ${JSON.stringify(a.title)}, ${JSON.stringify(articleUrl(a.id))})">WhatsApp</button>
+          <button class="ghost small" onclick="copyText(${JSON.stringify(articleUrl(a.id))})">Copy link</button>
+        </div>
+        <div style="margin-top:18px">
+          <h4>Article poll</h4>
+          <div id="articlePoll"></div>
+        </div>
+      </article>`;
+    renderArticlePoll(a);
+  }
+
+  function renderArticlePoll(a){
+    const key = 'poll_'+a.id;
+    const p = LS.get(key, {voted:false, choice:null, counts:{yes:a.poll.yes, no:a.poll.no, depends:a.poll.depends}});
+    function draw(){
+      const total = p.counts.yes + p.counts.no + p.counts.depends || 1;
+      $('#articlePoll').innerHTML = p.voted
+        ? `<p>आफ्नो वोट: <strong>${p.choice}</strong></p>
+           <div class="small">Yes <div class="bar-wrap"><div style="width:${(p.counts.yes/total*100).toFixed(1)}%"></div></div></div>
+           <div class="small">No <div class="bar-wrap"><div style="width:${(p.counts.no/total*100).toFixed(1)}%"></div></div></div>
+           <div class="small">Depends <div class="bar-wrap"><div style="width:${(p.counts.depends/total*100).toFixed(1)}%"></div></div></div>`
+        : `<div class="row">
+             <button class="ghost small" data-vote="yes">Yes</button>
+             <button class="ghost small" data-vote="no">No</button>
+             <button class="ghost small" data-vote="depends">Depends</button>
+           </div>
+           <p class="tiny muted">एक पटक मात्र वोट गर्न सकिन्छ।</p>`;
+      $$('#articlePoll [data-vote]').forEach(b=>b.onclick=()=>voteArticle(a.id, b.dataset.vote));
+    }
+    draw();
+  }
+  function voteArticle(id, choice){
+    const key = 'poll_'+id;
+    const a = state.articles.find(x=>x.id === id);
+    const p = LS.get(key, {voted:false, choice:null, counts:{yes:a.poll.yes,no:a.poll.no,depends:a.poll.depends}});
+    if(p.voted){ toast('You already voted on this device'); return; }
+    p.voted = true; p.choice = choice; p.counts[choice] = (p.counts[choice]||0)+1;
+    LS.set(key, p);
+    toast('Vote counted');
+    renderArticlePoll(a);
+  }
+
+  function share(kind, text, url){
+    if(kind === 'facebook') window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url), '_blank');
+    if(kind === 'whatsapp') window.open('https://wa.me/?text='+encodeURIComponent(text+' '+url), '_blank');
+    if(kind === 'copy') copyText(url);
+  }
+  window.share = share;
+
+  // QUIZ
+  function renderQuizList(){
+    $('#quizList').innerHTML = state.quizzes.map(q=>`
+      <div class="card quiz-card">
+        <div class="big">${q.icon}</div>
+        <h3>${q.title}</h3>
+        <p class="muted small">${q.questions.length} प्रश्न · तुरुन्तै फीडबैक</p>
+        <button class="gold small" data-start-quiz="${q.id}">सुरु गर्नुहोस्</button>
+      </div>`).join('');
+    $$('[data-start-quiz]').forEach(b=>b.onclick=()=>startQuiz(b.dataset.startQuiz));
+  }
+
+  function startQuiz(id){
+    const q = state.quizzes.find(x=>x.id === id);
+    if(!q) return;
+    state.quiz = {id, q, idx:0, correct:0};
+    $('#quizList').hidden = true;
+    $('#quizRunner').hidden = false;
+    $('#quizResult').hidden = true;
+    renderQuestion();
+  }
+
+  function renderQuestion(){
+    const s = state.quiz;
+    if(!s) return;
+    const q = s.q.questions[s.idx];
+    $('#quizTitle').textContent = s.q.title;
+    $('#quizProgress').textContent = (s.idx+1) + ' / ' + s.q.questions.length;
+    $('#quizBar').style.width = ((s.idx+1)/s.q.questions.length*100)+'%';
+    $('#questionText').textContent = q.q;
+    $('#questionOptions').innerHTML = q.o.map((opt,i)=>`<button class="quiz-option" data-opt="${i}">${opt}</button>`).join('');
+    $('#quizFeedback').hidden = true;
+    $('#nextQuestion').hidden = true;
+    $('#scoreSoFar').textContent = 'Score: ' + s.correct;
+    $$('#questionOptions [data-opt]').forEach(b=>b.onclick=()=>answerQuestion(Number(b.dataset.opt)));
+  }
+
+  function answerQuestion(selected){
+    const s = state.quiz;
+    const q = s.q.questions[s.idx];
+    $$('#questionOptions [data-opt]').forEach((b,i)=>{
+      b.disabled = true;
+      if(i === q.a) b.classList.add('correct');
+      if(i === selected && i !== q.a) b.classList.add('wrong');
+    });
+    const ok = selected === q.a;
+    if(ok) s.correct++;
+    $('#quizFeedback').hidden = false;
+    $('#quizFeedback').className = 'feedback ' + (ok ? '' : 'bad');
+    $('#quizFeedback').textContent = (ok ? 'ठीक छ! ' : 'सही उत्तर: ') + q.e;
+    $('#scoreSoFar').textContent = 'Score: ' + s.correct;
+    $('#nextQuestion').hidden = false;
+    $('#nextQuestion').onclick = ()=>{
+      if(s.idx >= s.q.questions.length-1) finishQuiz();
+      else { s.idx++; renderQuestion(); }
+    };
+  }
+
+  function finishQuiz(){
+    const s = state.quiz;
+    const pct = Math.round(s.correct / s.q.questions.length * 100);
+    $('#quizList').hidden = true;
+    $('#quizRunner').hidden = true;
+    $('#quizResult').hidden = false;
+    const message = pct >= 80 ? 'उत्कृष्ट! संस्कृतिको गहिरो ज्ञान छ।' : pct >= 50 ? 'राम्रो! अझै अभ्यास गर्नुहोस्।' : 'राम्रो सुरु! सनातन इतिहास पढ्नुहोस्।';
+    $('#quizResult').innerHTML = `
+      <div class="card frame">
+        <h4>Heritage Score</h4>
+        <div class="result-card" id="resultCard" style="height:520px;width:100%;font-size:24px">
+          <div><h2>${s.q.title}</h2><p>${s.q.questions.length} प्रश्न</p></div>
+          <div class="score">${pct}%</div>
+          <div class="msg">${message}</div>
+          <div class="foot">Mithila Chronicle · Heritage Score</div>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <button id="downloadResult" class="gold small">Download result PNG</button>
+          <button id="challengeResult" class="ghost small">Challenge a friend</button>
+          <button class="ghost small" onclick="showPage('quiz')">Back to quizzes</button>
+        </div>
+      </div>`;
+    $('#downloadResult').onclick = ()=>downloadImage('#resultCard', 'mithila-score-'+pct+'.png');
+    $('#challengeResult').onclick = ()=>{
+      const url = location.origin + location.pathname + '?quiz='+encodeURIComponent(s.q.id)+'&score='+pct;
+      copyText(url);
+      toast('Challenge link copied');
+    };
+  }
+
+  // QUOTE CARDS
+  function renderQuoteGallery(){
+    $('#quoteGallery').innerHTML = state.quotes.map((q,i)=>`
+      <div class="card" style="padding:12px;cursor:pointer" data-pick-quote="${i}">
+        <div style="min-height:130px;border-radius:16px;background:${q.bg};color:${q.bg === '#fff8ed' ? '#2b1a17' : 'white'};display:grid;place-items:center;padding:16px;text-align:center;font-weight:800;border:5px solid #7a1f2b">
+          <div>
+            <div>“${q.text}”</div>
+            ${q.author ? `<div style="font-size:.78rem;opacity:.9;margin-top:6px">— ${q.author}</div>` : ''}
+          </div>
+        </div>
+      </div>`).join('');
+    $$('[data-pick-quote]').forEach(el=>el.onclick=()=>{
+      const q = state.quotes[Number(el.dataset.pickQuote)];
+      $('#quoteTextInput').value = q.author ? `“${q.text}”\n— ${q.author}` : `“${q.text}”`;
+      $('#quoteBg').value = q.bg;
+      renderQuotePreview();
+      toast('Quote loaded in preview');
+    });
+  }
+
+  function renderQuotePreview(){
+    const text = $('#quoteTextInput').value || ' ';
+    const bg = $('#quoteBg').value;
+    const el = $('#quotePreview');
+    el.style.whiteSpace = 'pre-line';
+    el.textContent = text;
+    el.style.background = bg;
+    el.style.color = bg === '#fff8ed' ? '#2b1a17' : 'white';
+    el.style.borderColor = '#7a1f2b';
+    el.style.fontSize = '28px';
+    if(state.quoteSize === '9:16'){ el.style.height = '680px'; el.style.width = '390px'; }
+    else { el.style.height = '420px'; el.style.width = '520px'; }
+  }
+
+  async function downloadImage(selector, filename){
+    const fn = window.htmlToImage && window.htmlToImage.toPng;
+    if(typeof fn !== 'function'){ toast('html-to-image not loaded'); return; }
+    try{
+      await document.fonts.ready;
+      const dataUrl = await fn(document.querySelector(selector), {pixelRatio:2, cacheBust:true});
+      const a = document.createElement('a');
+      a.href = dataUrl; a.download = filename; a.click();
+      toast('PNG downloaded');
+    }catch(e){ toast('Image export failed'); }
+  }
+
+  function renderWordToday(){
+    const w = state.words[new Date().getDate() % state.words.length];
+    $('#wordToday').textContent = w.word;
+    $('#wordMeaning').textContent = w.meaning;
+    $('#wordExample').textContent = w.example;
+    $('#wordArchive').innerHTML = state.words.map(x=>`<div class="admin-item"><strong>${x.word}</strong> — ${x.meaning}<div class="tiny muted">${x.example}</div></div>`).join('');
+  }
+
+  function renderMyth(){
+    const m = mythItems[state.mythIndex % mythItems.length];
+    $('#mythCard').innerHTML = `<span class="myth-label">${m.type}</span><div class="myth-text">${m.text}</div><div class="row small muted"><span>Mithila Chronicle</span><span>${state.mythIndex+1} / ${mythItems.length}</span></div>`;
+    $('#mythCount').textContent = (state.mythIndex+1) + ' / ' + mythItems.length;
+  }
+  function stepMyth(n){ state.mythIndex = (state.mythIndex + n + mythItems.length) % mythItems.length; renderMyth(); }
+
+  function renderStories(){
+    const approved = state.stories.filter(s=>s.approved);
+    $('#storiesList').innerHTML = approved.length ? approved.map(s=>`
+      <div class="card">
+        ${s.photo ? `<img class="story-photo" src="${s.photo}" alt="">` : ''}
+        <h4>${s.name} · ${s.village}</h4>
+        <p class="muted small">${s.story}</p>
+      </div>`).join('') : '<p class="muted">अझै कुनै approve भएको कथा छैन।</p>';
+  }
+
+  function renderQA(){
+    $('#qaList').innerHTML = state.questions.map(q=>`
+      <div class="admin-item"><strong>${q.name || 'Anonymous'}</strong> asks: ${q.question}
+      <div class="small muted">Answer: ${q.answer || 'जवाफ प्रतीक्षा गर्दै।'}</div></div>`).join('');
+  }
+
+  function renderAdmin(){
+    if(!state.adminOk){ $('#adminContent').hidden = true; return; }
+    $('#adminContent').hidden = false;
+    $('#adminArticles').innerHTML = state.articles.map(a=>`<div class="admin-item"><strong>${a.title}</strong><div class="row"><button class="ghost small" data-edit-article="${a.id}">Edit</button><button class="ghost small" data-del-article="${a.id}">Delete</button></div></div>`).join('');
+    $$('#adminArticles [data-edit-article]').forEach(b=>b.onclick=()=>{
+      const a = state.articles.find(x=>x.id === b.dataset.editArticle);
+      $('#adminArticleId').value = a.id;
+      $('#adminArticleTitle').value = a.title;
+      $('#adminArticleCategory').value = a.category;
+      $('#adminArticleExcerpt').value = a.excerpt;
+      $('#adminArticleBody').value = a.body;
+      toast('Article loaded for edit');
+    });
+    $$('#adminArticles [data-del-article]').forEach(b=>b.onclick=()=>{
+      state.articles = state.articles.filter(x=>x.id !== b.dataset.delArticle);
+      LS.set('mithila_articles', state.articles);
+      renderAdmin(); renderArticles(); renderHomeArticles(); toast('Article deleted');
+    });
+    $('#adminQuizzes').innerHTML = state.quizzes.map(q=>`<div class="admin-item"><strong>${q.title}</strong><button class="ghost small" data-del-quiz="${q.id}">Delete</button></div>`).join('');
+    $$('#adminQuizzes [data-del-quiz]').forEach(b=>b.onclick=()=>{
+      state.quizzes = state.quizzes.filter(x=>x.id !== b.dataset.delQuiz);
+      LS.set('mithila_quizzes', state.quizzes);
+      renderAdmin(); renderQuizList(); renderHomeQuizzes(); toast('Quiz deleted');
+    });
+    $('#adminCards').innerHTML = state.quotes.map(q=>`<div class="admin-item">“${q.text}” ${q.author ? '<span class="tiny muted">— '+q.author+'</span>' : ''} <button class="ghost small" data-del-card="${q.id}">Delete</button></div>`).join('');
+    $$('#adminCards [data-del-card]').forEach(b=>b.onclick=()=>{
+      state.quotes = state.quotes.filter(x=>x.id !== b.dataset.delCard);
+      LS.set('mithila_quotes', state.quotes);
+      renderAdmin(); renderQuoteGallery(); toast('Card deleted');
+    });
+    $('#adminWords').innerHTML = state.words.map(w=>`<div class="admin-item"><strong>${w.word}</strong> — ${w.meaning}<button class="ghost small" data-del-word="${w.id}">Delete</button></div>`).join('');
+    $$('#adminWords [data-del-word]').forEach(b=>b.onclick=()=>{
+      state.words = state.words.filter(x=>String(x.id) !== String(b.dataset.delWord));
+      LS.set('mithila_words', state.words);
+      renderAdmin(); renderWordToday(); toast('Word deleted');
+    });
+    $('#adminStories').innerHTML = state.stories.map(s=>`<div class="admin-item"><strong>${s.name} · ${s.village}</strong> (${s.approved ? 'Approved' : 'Pending'})<div>${s.story.slice(0,120)}…</div><div class="row"><button class="ghost small" data-approve-story="${s.id}">Approve</button><button class="ghost small" data-del-story="${s.id}">Delete</button></div></div>`).join('');
+    $$('#adminStories [data-approve-story]').forEach(b=>b.onclick=()=>{
+      const s = state.stories.find(x=>x.id === Number(b.dataset.approveStory));
+      if(s){ s.approved = true; LS.set('mithila_stories', state.stories); renderAdmin(); renderStories(); toast('Story approved'); }
+    });
+    $$('#adminStories [data-del-story]').forEach(b=>b.onclick=()=>{
+      state.stories = state.stories.filter(x=>x.id !== Number(b.dataset.delStory));
+      LS.set('mithila_stories', state.stories);
+      renderAdmin(); renderStories(); toast('Story deleted');
+    });
+    $('#adminPolls').innerHTML = state.articles.map(a=>{
+      const p = LS.get('poll_'+a.id, {counts:a.poll});
+      return `<div class="admin-item">${a.title}<br><span class="tiny">Y:${p.counts.yes||0} N:${p.counts.no||0} D:${p.counts.depends||0}</span> <button class="ghost small" data-reset-poll="${a.id}">Reset</button></div>`;
+    }).join('');
+    $$('#adminPolls [data-reset-poll]').forEach(b=>b.onclick=()=>{
+      LS.remove('poll_'+b.dataset.resetPoll);
+      renderAdmin();
+      toast('Poll reset');
+    });
+  }
+
+  function init(){
+    document.body.classList.toggle('dark', state.dark);
+    $('#langSelect').value = state.lang;
+    $('#darkToggle').textContent = state.dark ? '☀️' : '🌙';
+    $('#darkToggle').onclick = ()=>{ state.dark = !state.dark; document.body.classList.toggle('dark', state.dark); LS.set('mithila_dark', state.dark); $('#darkToggle').textContent = state.dark ? '☀️' : '🌙'; };
+    $('#langSelect').onchange = e=>setLang(e.target.value);
+
+    $$('[data-nav]').forEach(b=>b.onclick=(e)=>{ e.preventDefault(); showPage(b.dataset.nav); });
+    $$('[data-quote-size]').forEach(b=>b.onclick=()=>{ state.quoteSize = b.dataset.quoteSize; renderQuotePreview(); });
+
+    // Sanatan controls
+    $$('#sanatanFilters [data-era-filter]').forEach(btn=>btn.onclick=()=>{
+      $$('#sanatanFilters [data-era-filter]').forEach(x=>x.classList.remove('active'));
+      btn.classList.add('active');
+      state.sanatanFilter = btn.dataset.eraFilter;
+      renderSanatanTimeline();
+    });
+    $('#toggleAutoUpdate').onclick = ()=>{
+      state.autoEnabled = !state.autoEnabled;
+      const badge = $('#sanatanLiveBadge');
+      const hBadge = $('#homeSanatanBadge');
+      if(state.autoEnabled){
+        $('#toggleAutoUpdate').textContent = 'Pause Auto';
+        badge.classList.remove('paused');
+        badge.innerHTML = '<span class="live-dot"></span>Auto-Update ON';
+        hBadge.classList.remove('paused');
+        toast('Auto-update resumed');
+      } else {
+        $('#toggleAutoUpdate').textContent = 'Resume Auto';
+        badge.classList.add('paused');
+        badge.innerHTML = '<span class="live-dot"></span>Paused';
+        hBadge.classList.add('paused');
+        toast('Auto-update paused');
+      }
+    };
+    $('#manualRefreshSanatan').onclick = ()=>{ triggerAutoAdvance(true); toast('Updated to next epoch'); };
+    $('#nextRealQuote').onclick = ()=>{
+      state.sanatanQuoteIdx = (state.sanatanQuoteIdx + 1) % realQuotes.length;
+      renderLiveQuoteBox();
+      dailyQuote();
+    };
+
+    updateStreak();
+    renderDebatePoll();
+    renderAll();
+    renderAdmin();
+    updateCountdowns();
+    pushAutoLog('प्रारम्भ: सनातन धर्मको आदि कालदेखि अनन्त चक्रसम्मको अटो-अपडेट सुरु भयो।');
+    startAutoUpdater();
+
+    $('#newsletterForm').onsubmit = e=>{ e.preventDefault(); toast('Subscribed thank you'); e.target.reset(); };
+    $('#storyForm').onsubmit = e=>{
+      e.preventDefault();
+      const file = $('#storyPhoto').files[0];
+      const saveStory = (photoData)=>{
+        const story = {id:Date.now(), name:$('#storyName').value, village:$('#storyVillage').value, story:$('#storyText').value, photo: photoData || '', approved:false};
+        state.stories.unshift(story);
+        LS.set('mithila_stories', state.stories);
+        renderStories(); renderAdmin(); toast('Submitted for admin approval');
+        e.target.reset();
+      };
+      if(file){
+        const reader = new FileReader();
+        reader.onload = ()=>saveStory(reader.result);
+        reader.readAsDataURL(file);
+      } else {
+        saveStory('');
+      }
+    };
+    $('#askForm').onsubmit = e=>{
+      e.preventDefault();
+      state.questions.unshift({id:Date.now(), name:$('#askName').value || 'Anonymous', question:$('#askQuestion').value, answer:'', answered:false});
+      LS.set('mithila_questions', state.questions);
+      renderQA(); e.target.reset(); toast('Question submitted');
+    };
+    $('#speakWord').onclick = ()=>{ const w = state.words[new Date().getDate() % state.words.length]; if('speechSynthesis' in window) speechSynthesis.speak(new SpeechSynthesisUtterance(w.word)); };
+    $('#shareWord').onclick = ()=>{ const w = state.words[new Date().getDate() % state.words.length]; copyText(w.word + ' — ' + w.meaning); };
+    $('#mythNext').onclick = ()=>stepMyth(1);
+    $('#mythPrev').onclick = ()=>stepMyth(-1);
+    let touchX = null;
+    $('#mythCard').addEventListener('touchstart', e=>{ touchX = e.changedTouches[0].clientX; });
+    $('#mythCard').addEventListener('touchend', e=>{ if(touchX === null) return; const dx = e.changedTouches[0].clientX - touchX; if(Math.abs(dx) > 40) stepMyth(dx < 0 ? 1 : -1); touchX = null; });
+
+    $('#quoteTextInput').oninput = renderQuotePreview;
+    $('#quoteBg').onchange = renderQuotePreview;
+    $('#downloadQuote').onclick = ()=>downloadImage('#quotePreview', 'mithila-quote-'+state.quoteSize.replace(':','x')+'.png');
+
+    $('#adminArticleForm').onsubmit = e=>{
+      e.preventDefault();
+      const id = $('#adminArticleId').value;
+      const data = {title:$('#adminArticleTitle').value, category:$('#adminArticleCategory').value || 'सामान्य', excerpt:$('#adminArticleExcerpt').value, body:$('#adminArticleBody').value, readTime:5, date:new Date().toISOString().slice(0,10), poll:{yes:0,no:0,depends:0}};
+      if(id){ const a = state.articles.find(x=>x.id === id); Object.assign(a, data); }
+      else { data.id = 'a'+Date.now(); state.articles.unshift(data); }
+      LS.set('mithila_articles', state.articles);
+      $('#adminArticleId').value = '';
+      e.target.reset();
+      renderAdmin(); renderArticles(); renderHomeArticles(); toast('Article saved');
+    };
+    $('#adminCardForm').onsubmit = e=>{
+      e.preventDefault();
+      state.quotes.unshift({id:'c'+Date.now(), text:$('#adminCardText').value, author:$('#adminCardAuthor').value || '', template:'classic', bg:$('#adminCardBg').value});
+      LS.set('mithila_quotes', state.quotes);
+      e.target.reset();
+      renderAdmin(); renderQuoteGallery(); toast('Card added');
+    };
+    $('#adminWordForm').onsubmit = e=>{
+      e.preventDefault();
+      state.words.unshift({id:'w'+Date.now(), word:$('#adminWord').value, meaning:$('#adminWordMeaning').value, example:$('#adminWordExample').value});
+      LS.set('mithila_words', state.words);
+      e.target.reset();
+      renderAdmin(); renderWordToday(); toast('Word added');
+    };
+    $('#generateHooks').onclick = ()=>{
+      const text = $('#hookInput').value.trim();
+      if(!text){ toast('Paste article text'); return; }
+      const first = text.slice(0, 110).replace(/\s+/g,' ');
+      const hooks = [
+        '“' + first + '…” यो कुरा ध्यान दिनुहोस् — Mithila Chronicle मा पूरा लेख पढ्नुहोस्।',
+        'संस्कृति, कथा र परम्पराबारे नयाँ ज्ञान: “' + first.slice(0, 80) + '…” — आजै पढ्नुहोस्।',
+        'तपाईंलाई थाहा छ? सनातन र मिथिला संस्कृति जोगाउन Mithila Chronicle को नयाँ लेख हेर्नुहोस्।'
+      ];
+      $('#hookOutput').innerHTML = hooks.map(h=>`<div class="admin-item">${h}</div>`).join('');
+      toast('3 hooks generated');
+    };
+    $('#importQuiz').onclick = ()=>{
+      const text = $('#quizImport').value.trim();
+      if(!text){ toast('Paste quiz data'); return; }
+      const blocks = text.split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean);
+      const parsed = blocks.map(block=>{
+        const lines = block.split('\n');
+        const title = lines.shift().replace(/^QUIZ:\s*/i,'') || 'Imported quiz';
+        const questions = lines.filter(Boolean).map(line=>{
+          const p = line.split('|');
+          return {q:p[0] || 'Question', o:[p[1]||'',p[2]||'',p[3]||'',p[4]||''], a:Number(p[5])||0, e:p[6]||''};
+        });
+        return {id:'u'+Date.now()+Math.random(), title, questions, icon:'🧠'};
+      });
+      state.quizzes.push(...parsed);
+      LS.set('mithila_quizzes', state.quizzes);
+      renderAdmin(); renderQuizList(); renderHomeQuizzes(); toast('Quiz imported');
+    };
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
